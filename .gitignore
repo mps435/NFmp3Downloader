@@ -1,6 +1,7 @@
 # --- Maven Build Artifacts ---
 /target/
 dependency-reduced-pom.xml
+NFmp3Downloader_2.zip
 
 # --- jpackage & Installers ---
 /release/

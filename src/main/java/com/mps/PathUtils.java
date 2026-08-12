@@ -43,11 +43,9 @@ public class PathUtils {
         return getAppDataDirectory().resolve(APP_NAME).resolve("bin");
     }
 
-public static Path getIconPath() {
+    public static Path getIconPath() {
         Path appDataDir = getAppDataDirectory().resolve(APP_NAME);
         Path iconDest = appDataDir.resolve("icon.ico");
-
-        // חילוץ האייקון מתוך משאבי התוכנה אל תיקייה אמיתית במחשב (AppData)
         if (!Files.exists(iconDest)) {
             try (java.io.InputStream in = PathUtils.class.getResourceAsStream("/icon.ico")) {
                 if (in != null) {

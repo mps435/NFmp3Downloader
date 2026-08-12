@@ -23,6 +23,7 @@ public class NativeFolderDialog {
         String script = buildScript(safeTitle, false, filter, iconPath);
         return executePowerShell(script);
     }
+
     private static String buildScript(String title, boolean isFolderPicker, String filter, String iconPath) {
         StringBuilder sb = new StringBuilder();
         sb.append("$OutputEncoding = [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; ");
@@ -47,7 +48,7 @@ public class NativeFolderDialog {
             sb.append("$d.Filter = '").append(filter).append("'; ");
         }
 
-sb.append("$dummy = New-Object System.Windows.Forms.Form; ");
+        sb.append("$dummy = New-Object System.Windows.Forms.Form; ");
 
         sb.append("$dummy.Text = '").append(title).append("'; ");
         sb.append("$iconPath = '").append(iconPath.replace("'", "''")).append("'; ");
@@ -59,7 +60,8 @@ sb.append("$dummy = New-Object System.Windows.Forms.Form; ");
         sb.append("$dummy.TopLevel = $true; ");
 
         sb.append("$dummy.ShowInTaskbar = $false; ");
-        sb.append("$dummy.Opacity = 0; ");        sb.append("$dummy.StartPosition = 'CenterScreen'; ");
+        sb.append("$dummy.Opacity = 0; ");
+        sb.append("$dummy.StartPosition = 'CenterScreen'; ");
         sb.append("$dummy.Show(); ");
         sb.append("$dummy.Activate(); ");
 

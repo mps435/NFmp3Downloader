@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="title">NFmp3Downloader</title>
+    <title data-i18n="title">NF Downloader</title>
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -651,6 +651,10 @@
             color: white;
             text-decoration: none;
             display: inline-block;
+            font-family: 'Varela Round', sans-serif;
+
+            font-weight: 600;
+
         }
 
         .update-btn-main:hover {
@@ -685,6 +689,7 @@
             border-radius: 5px;
             font-size: 0.8rem;
             cursor: pointer;
+            font-family: 'Varela Round', sans-serif;
         }
 
         .update-btn-secondary:hover {
@@ -2108,7 +2113,287 @@
         .extension-drag-btn:active {
             transform: scale(0.95);
         }
+
+        #custom-alert-modal {
+            z-index: 99999 !important;
+        }
+
+        .ext-settings-modal .modal-content {
+            background: #fdfdfd;
+            color: #333;
+            border: none;
+            border-top: 5px solid #d85a53;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            max-width: 600px !important;
+        }
+
+        .ext-settings-modal h3 {
+            color: #2c3e50;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.3rem;
+        }
+
+        .ext-setting-section {
+            margin-bottom: 25px;
+            text-align: right;
+        }
+
+        .ext-setting-section h4 {
+            margin: 0 0 5px 0;
+            color: #2c3e50;
+            font-size: 1.05rem;
+        }
+
+        .ext-setting-section p {
+            margin: 0 0 15px 0;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+        }
+
+        .style-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            direction: rtl;
+        }
+
+        .style-card {
+            border: 2px solid #ecf0f1;
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .style-card:hover {
+            border-color: #bdc3c7;
+        }
+
+        .style-card.active {
+            border-color: #d85a53;
+            background: #fff9f9;
+        }
+
+        .style-card input {
+            display: none;
+        }
+
+        .style-preview {
+            width: 100%;
+            height: 50px;
+            background: #ecf0f1;
+            border-radius: 6px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .btn-mock {
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .ext-btn-primary {
+            background: #d85a53;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        }
+
+        .ext-btn-primary:hover {
+            background: #c44c46;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+        }
+
+        .ext-btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .ext-btn-blue {
+            background: #4d90b3;
+        }
+
+        .ext-btn-blue:hover {
+            background: #3c7897;
+        }
+
+        .ext-btn-secondary {
+            background: #7f8c8d;
+        }
+
+        .ext-btn-secondary:hover {
+            background: #6c7a7b;
+        }
+
+        #subs-options-wrapper {
+            margin: 20px -25px -25px -25px;
+            border-top: 1px solid #444;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 0 0 13px 13px;
+            overflow: hidden;
+        }
+
+        #subs-toggle-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 0;
+            cursor: pointer;
+            color: #aaa;
+            font-size: 0.9rem;
+            transition: background 0.2s, color 0.2s;
+            user-select: none;
+        }
+
+        #subs-toggle-bar:hover {
+            background: rgba(255, 255, 255, 0.03);
+            color: #fff;
+        }
+
+        .circled-arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            border: 1px solid #777;
+            border-radius: 50%;
+            transition: transform 0.3s ease, border-color 0.2s;
+        }
+
+        #subs-toggle-bar:hover .circled-arrow {
+            border-color: var(--color-blue);
+        }
+
+        .circled-arrow svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        #subs-toggle-bar.open .circled-arrow {
+            transform: rotate(180deg);
+        }
+
+        #subs-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            background: rgba(0, 0, 0, 0.15);
+        }
+
+        #subs-panel.open {
+            max-height: 200px;
+        }
+
+        .subs-panel-content {
+            padding: 15px 25px 20px 25px;
+            border-top: 1px solid #333;
+        }
+
+        .subs-main-switch {
+            display: flex;
+            align-items: center;
+        }
+
+        #subs-extra-options {
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        #subs-extra-options.visible {
+            max-height: 150px;
+            opacity: 1;
+        }
+
+        .subs-row {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 12px;
+        }
+
+        html[dir="ltr"] .subs-main-switch .switch {
+            transform-origin: center left !important;
+        }
+
+        html[dir="rtl"] .subs-main-switch .switch {
+            transform-origin: center right !important;
+        }
+
+        .sub-lang-select {
+            background-color: #222;
+            color: #eee;
+            border: 1px solid #555;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-family: 'Varela Round', sans-serif;
+            font-size: 0.85rem;
+            outline: none;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .sub-lang-select:hover,
+        .sub-lang-select:focus {
+            border-color: var(--color-blue);
+        }
+
+        .subs-radio-label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            user-select: none;
+            color: #ccc;
+        }
+
+        .subs-radio-label input[type="radio"] {
+            accent-color: var(--color-blue);
+            width: 14px;
+            height: 14px;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .subs-radio-label:hover {
+            color: #fff;
+        }
     </style>
+
 </head>
 
 <body>
@@ -2147,7 +2432,7 @@
         <span data-i18n="history_title" class="settings-text">היסטוריה</span>
     </button>
 
-    <a href="https://buymeacoffee.com/mps435" target="_blank" id="main-bmc-link" title="קנה לי קפה ☕">
+    <a href="https://buymeacoffee.com/mps435" target="_blank" id="main-bmc-link" data-i18n-title="buy_me_coffee" title="קנה לי קפה ☕">
         <img src="bmc-brand-logo.svg" alt="Buy Me A Coffee">
     </a>
 
@@ -2255,7 +2540,7 @@
             <hr style="border: 0; border-top: 1px solid #444; margin: 10px 0;">
             <div class="setting-row clickable" id="extension-guide-row" style="cursor: pointer;">
                 <div class="setting-label">
-                    <span class="setting-icon">
+                    <span class="setting-icon" id="ext-row-icon">
                         <svg viewBox="0 0 24 24" class="svg-icon setting-icon">
                             <path
                                 d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
@@ -2264,7 +2549,7 @@
                             <line x1="12" y1="22.08" x2="12" y2="12"></line>
                         </svg>
                     </span>
-                    <span data-i18n="extension_menu_btn">תוסף לדפדפן</span>
+                    <span id="ext-btn-text" data-i18n="extension_menu_btn">תוסף לדפדפן</span>
                 </div>
                 <span style="font-size: 1.2rem;">ᐳ</span>
             </div>
@@ -2349,7 +2634,7 @@
     </div>
 
     <header> <img id="app-icon" alt="App Icon">
-        <h1 data-i18n="title">NFmp3Downloader</h1>
+        <h1 data-i18n="title">NF Downloader</h1>
     </header>
 
     <div id="app-container">
@@ -2458,121 +2743,193 @@
                         </div>
 
                     </div>
-                </div>
 
-                <div id="multi-link-section" style="display: none;">
-                    <p data-i18n="multi_link_instructions"></p>
-                    <textarea id="multi-link-area" data-i18n-placeholder="multi_link_placeholder"></textarea>
-                    <div class="multi-link-buttons">
-                        <div class="dropdown">
-                            <button id="multi-download-btn">
-                                MP3
-                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                                    <polyline points="7 10 12 15 17 10"></polyline>
-                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                    <div id="subs-options-wrapper" style="display: none;">
+
+                        <div id="subs-toggle-bar">
+                            <span class="circled-arrow">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
-                            </button>
-                            <div id="multi-mp3-quality-dropdown" class="dropdown-content"></div>
+                            </span>
+                            <span data-i18n="subs_additional_options">אפשרויות הורדה נוספות</span>
                         </div>
-                        <div class="dropdown">
-                            <button id="multi-video-btn" class="video-btn">
-                                MP4
-                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                                    <polyline points="7 10 12 15 17 10"></polyline>
-                                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                                </svg>
-                            </button>
-                            <div id="multi-video-quality-dropdown" class="dropdown-content"></div>
+
+                        <div id="subs-panel">
+                            <div class="subs-panel-content">
+
+                                <div class="subs-main-switch" style="justify-content: flex-start; gap: 8px;">
+                                    <label class="subs-checkbox-label" style="margin: 0;">
+                                        <input type="checkbox" id="enable-subs-switch">
+                                        <span style="font-weight: 500; font-size: 0.95rem; color: #eee;" data-i18n="subs_download_toggle">הורדת כתוביות</span>
+                                    </label>
+                                    <span style="font-size: 0.75rem; color: #888; margin-inline-start: 4px;" data-i18n="subs_video_only">(רלוונטי לוידאו בלבד)</span>
+                                </div>
+
+                                <div id="subs-extra-options">
+                                    <div class="subs-row"
+                                        style="margin-top: 15px; border-top: 1px dashed #444; padding-top: 15px;">
+                                        <span style="font-size: 0.85rem; color: #ccc;" data-i18n="subs_language">שפת
+                                            הורדה:</span>
+                                        <select id="subs-lang-select" class="sub-lang-select">
+                                            <option value="he" data-i18n="subs_lang_he">עברית (Hebrew)</option>
+                                            <option value="en" data-i18n="subs_lang_en">אנגלית (English)</option>
+                                            <optgroup id="subs-all-langs-group" label="כל השפות בסרטון"></optgroup>
+                                        </select>
+                                    </div>
+                                    <div class="subs-row"
+                                        style="margin-top: 12px; flex-direction: column; align-items: flex-start; gap: 8px;">
+                                        <span style="font-size: 0.85rem; color: #ccc;" data-i18n="subs_save_as">שמור
+                                            כ:</span>
+                                        <div style="display: flex; gap: 15px; margin-inline-start: 5px;">
+                                            <label class="subs-radio-label" data-i18n-title="subs_tooltip_separate"
+                                                title="שומר כקובץ .srt נפרד לצד הסרטון">
+                                                <input type="radio" name="subs-type" value="separate">
+                                                <span style="font-size: 0.85rem;" data-i18n="subs_type_separate">בקובץ
+                                                    נפרד</span>
+                                            </label>
+                                            <label class="subs-radio-label" data-i18n-title="subs_tooltip_embed"
+                                                title="מוסיף כרצועת כתוביות לבחירה (CC) בנגן">
+                                                <input type="radio" name="subs-type" value="embed" checked>
+                                                <span style="font-size: 0.85rem;" data-i18n="subs_type_embed">מוטמע
+                                                    בסרטון</span>
+                                            </label>
+                                            <label class="subs-radio-label" data-i18n-title="subs_tooltip_burn"
+                                                title="מטמיע את הכתוביות בתוך התמונה עצמה (תהליך ארוך יותר)">
+                                                <input type="radio" name="subs-type" value="burn">
+                                                <span style="font-size: 0.85rem;" data-i18n="subs_type_burn">צרוב
+                                                    לסרטון</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <button id="multi-cancel-btn" data-i18n="multi_cancel_btn"></button>
                     </div>
-                </div>
-            </div>
+                </div> 
 
-            <div id="media-info-container">
-                <img id="media-thumb" src="" alt="Thumbnail">
-                <span id="media-title">Loading title...</span>
-            </div>
+                                <div id="multi-link-section" style="display: none;">
+                                    <p data-i18n="multi_link_instructions"></p>
+                                    <textarea id="multi-link-area"
+                                        data-i18n-placeholder="multi_link_placeholder"></textarea>
+                                    <div class="multi-link-buttons">
+                                        <div class="dropdown">
+                                            <button id="multi-download-btn">
+                                                MP3
+                                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                                </svg>
+                                            </button>
+                                            <div id="multi-mp3-quality-dropdown" class="dropdown-content"></div>
+                                        </div>
+                                        <div class="dropdown">
+                                            <button id="multi-video-btn" class="video-btn">
+                                                MP4
+                                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                                </svg>
+                                            </button>
+                                            <div id="multi-video-quality-dropdown" class="dropdown-content"></div>
+                                        </div>
+                                        <button id="multi-cancel-btn" data-i18n="multi_cancel_btn"></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="media-info-container">
+                                <img id="media-thumb" src="" alt="Thumbnail">
+                                <span id="media-title">Loading title...</span>
+                            </div>
 
-            <div id="status-section">
-                <div id="status-connecting" class="status-message" data-i18n="connecting"></div>
-                <div id="status-launching" class="status-message" style="display: none;">
-                    <div class="spinner"></div><span data-i18n="launching"></span>
-                </div>
+                            <div id="status-section">
+                                <div id="status-connecting" class="status-message" data-i18n="connecting"></div>
+                                <div id="status-launching" class="status-message" style="display: none;">
+                                    <div class="spinner"></div><span data-i18n="launching"></span>
+                                </div>
 
-                <div id="status-requesting" class="status-message" style="display: none;">
-                    <div class="loading-dots">
-                        <div></div>
-                        <div></div>
-                        <div></div>
-                    </div><span data-i18n="requesting"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
+                                <div id="status-requesting" class="status-message" style="display: none;">
+                                    <div class="loading-dots">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div><span data-i18n="requesting"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
 
-                <div id="status-resolving-playlist" class="status-message" style="display: none;">
-                    <div class="loading-dots">
-                        <div></div>
-                        <div></div>
-                        <div></div>
-                    </div><span data-i18n="resolving_playlist"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
+                                <div id="status-resolving-playlist" class="status-message" style="display: none;">
+                                    <div class="loading-dots">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div><span data-i18n="resolving_playlist"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
 
-                <div id="status-downloading" class="status-message" style="display: none;">
-                    <div class="progress-bar-container">
-                        <div id="progress-bar" class="progress-bar"></div>
-                    </div>
-                    <span id="progress-text"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
-                <div id="status-playlist" class="status-message" style="display: none;">
-                    <div class="loading-dots">
-                        <div></div>
-                        <div></div>
-                        <div></div>
-                    </div>
-                    <span id="playlist-progress-text"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
-                <div id="status-merging" class="status-message" style="display: none;">
-                    <div class="spinner"></div><span data-i18n="merging"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
-                <div id="status-processing" class="status-message" style="display: none;">
-                    <div class="spinner"></div><span data-i18n="processing"></span>
-                    <div class="cancel-btn-container"><button class="cancel-btn" data-i18n="cancel_btn"></button></div>
-                </div>
-                <div id="status-update-check" class="status-message" style="display: none;">
-                    <div class="spinner"></div><span data-i18n="update_check"></span>
-                </div>
-                <div id="status-updating" class="status-message" style="display: none;">
-                    <div class="spinner"></div><span data-i18n="updating"></span>
-                </div>
-                <div id="status-success" class="status-message" style="display: none;">
-                    ✅ <span id="success-text"></span><br>
-                    <button class="reset-btn" data-i18n="download_another"></button>
-                </div>
-                <div id="status-error" class="status-message" style="display: none;">
-                    ❌ <span data-i18n="error_message"></span>
-                    <span id="log-link" data-i18n="view_log"></span>.<br>
-                    <button class="reset-btn" data-i18n="try_again"></button>
-                </div>
-                <div id="status-cancelled" class="status-message" style="display: none;">
-                    🚫 <span data-i18n="cancelled_message"></span><br>
-                    <button class="reset-btn" data-i18n="try_again"></button>
-                </div>
-                <div id="status-queue-complete" class="status-message" style="display: none;">
-                    <span id="queue-complete-icon"></span>
-                    <span id="queue-complete-text"></span><br>
-                    <button id="show-files-btn" class="reset-btn" data-i18n="show_files_btn"
-                        style="display: none;"></button>
-                    <button class="reset-btn" data-i18n="download_another"></button>
-                </div>
-            </div>
+                                <div id="status-downloading" class="status-message" style="display: none;">
+                                    <div class="progress-bar-container">
+                                        <div id="progress-bar" class="progress-bar"></div>
+                                    </div>
+                                    <span id="progress-text"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
+                                <div id="status-playlist" class="status-message" style="display: none;">
+                                    <div class="loading-dots">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+                                    <span id="playlist-progress-text"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
+                                <div id="status-merging" class="status-message" style="display: none;">
+                                    <div class="spinner"></div><span data-i18n="merging"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
+                                <div id="status-processing" class="status-message" style="display: none;">
+                                    <div class="spinner"></div><span data-i18n="processing"></span>
+                                    <div class="cancel-btn-container"><button class="cancel-btn"
+                                            data-i18n="cancel_btn"></button></div>
+                                </div>
+                                <div id="status-update-check" class="status-message" style="display: none;">
+                                    <div class="spinner"></div><span data-i18n="update_check"></span>
+                                </div>
+                                <div id="status-updating" class="status-message" style="display: none;">
+                                    <div class="spinner"></div><span data-i18n="updating"></span>
+                                </div>
+                                <div id="status-success" class="status-message" style="display: none;">
+                                    ✅ <span id="success-text"></span><br>
+                                    <button class="reset-btn" data-i18n="download_another"></button>
+                                </div>
+                                <div id="status-error" class="status-message" style="display: none;">
+                                    ❌ <span data-i18n="error_message"></span>
+                                    <span id="log-link" data-i18n="view_log"></span>.<br>
+                                    <button class="reset-btn" data-i18n="try_again"></button>
+                                </div>
+                                <div id="status-cancelled" class="status-message" style="display: none;">
+                                    🚫 <span data-i18n="cancelled_message"></span><br>
+                                    <button class="reset-btn" data-i18n="try_again"></button>
+                                </div>
+                                <div id="status-queue-complete" class="status-message" style="display: none;">
+                                    <span id="queue-complete-icon"></span>
+                                    <span id="queue-complete-text"></span><br>
+                                    <button id="show-files-btn" class="reset-btn" data-i18n="show_files_btn"
+                                        style="display: none;"></button>
+                                    <button class="reset-btn" data-i18n="download_another"></button>
+                                </div>
+                            </div>
         </main>
     </div>
 
@@ -2582,17 +2939,17 @@
                 <input type="checkbox" id="select-all-downloads">
             </div>
             <div class="toolbar-buttons">
-                <button id="bulk-pause-btn" title="השהה נבחרים">
+                <button id="bulk-pause-btn" data-i18n-title="bulk_pause_selected" title="השהה נבחרים">
                     <svg viewBox="0 0 24 24" class="svg-icon">
                         <path d="M10 4H6v16h4V4zm8 0h-4v16h4V4z"></path>
                     </svg>
                 </button>
-                <button id="bulk-resume-btn" title="המשך נבחרים">
+                <button id="bulk-resume-btn" data-i18n-title="bulk_resume_selected" title="המשך נבחרים">
                     <svg viewBox="0 0 24 24" class="svg-icon">
                         <path d="M5 3l14 9-14 9V3z"></path>
                     </svg>
                 </button>
-                <button id="bulk-delete-btn" title="מחק נבחרים">
+                <button id="bulk-delete-btn" data-i18n-title="bulk_delete_selected" title="מחק נבחרים">
                     <svg viewBox="0 0 24 24" class="svg-icon">
                         <path
                             d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6">
@@ -2618,7 +2975,7 @@
                 "queue_complete_fail": "All {total} files failed to download.",
                 "show_files_btn": "Show downloaded files",
                 "downloaded_files_title": "Downloaded Files:",
-                "lang_toggle": "🌐 עברית", "title": "NFmp3Downloader", "connecting": "Connecting to service...", "launching": "Launching the application...",
+                "lang_toggle": " עברית", "title": "NF Downloader", "connecting": "Connecting to service...", "launching": "Launching the application...",
                 "requesting": "Sending request to server...", "downloading": "Downloading...", "playlist_progress": "Downloading item {current} of {total}",
                 "merging": "Merging video and audio...", "processing": "Processing file... (adding thumbnail & metadata)", "update_check": "Possible error, checking for yt-dlp update...",
                 "updating": "updating yt-dlp...", "success_message": "The file is in your Downloads folder.", "download_another": "Download another file",
@@ -2627,9 +2984,21 @@
                 "playlist_confirm_mp3": "Playlist link detected.\n\nClick 'OK' to download the entire list.\nClick 'Cancel' to download only this single track.",
                 "playlist_confirm_video": "Playlist link detected.\n\nClick 'OK' to download the entire list as video files.\nClick 'Cancel' to download only this single video.",
                 "invalid_url_alert": "Please enter a valid YouTube link.", "bookmark_info": "To save as a bookmark, drag the following icon to your bookmarks bar.",
-                "bookmark_title": "NFmp3Downloader", "multi_link_instructions": "Paste one YouTube link per line.", "multi_link_placeholder": "https://...\nhttps://...",
+                "bookmark_title": "NF Downloader", "multi_link_instructions": "Paste one YouTube link per line.", "multi_link_placeholder": "https://...\nhttps://...",
                 "multi_download_btn": "Download All (MP3)", "multi_cancel_btn": "Back", "invalid_url_list_alert": "Please enter at least one valid YouTube link.",
-                "netfree_user": "NetFree Compatibility Mode", "no_internet_title": "No Internet Connection",
+                "netfree_user": "NetFree Compatibility Mode", "no_internet_title": "No Internet Connection", "duplicate_ext_title": "Duplicate Extensions Detected! ⚠️",
+                "duplicate_ext_desc": "It looks like you have multiple versions of the extension installed, which can cause conflicts.<br><br>Please open the extensions page (<b>chrome://extensions</b>), <b>remove all</b> NF Downloader extensions, and then drag in only the newest file.",
+                "duplicate_ext_btn": "Understood, I'll fix it",
+                "subs_save_as": "Save as:",
+                "subs_type_separate": "Separate file",
+                "subs_type_embed": "Embedded in video",
+                "subs_only_auto": "No manual subtitles (Auto only)",
+                "subs_type_burn": "Burned into video",
+                "subs_tooltip_separate": "Saves as a separate .srt file alongside the video",
+                "subs_tooltip_embed": "Adds as a selectable subtitle track (CC) without losing quality",
+                "subs_tooltip_burn": "Hardcodes subtitles directly into the video frames (takes longer)",
+                "subs_badge_error": "Failed",
+                "subs_error_details": "Subtitles Error:<br>Subtitles not found in the requested language, or the network request was blocked.<br><i>The main video was downloaded successfully.</i>",
                 "no_internet_text": "The application requires an active internet connection to work. Please check your network settings.",
                 "invalid_url_list_alert": "Please enter at least one valid YouTube link.", "update_available": "New version available!",
                 "whats_new": "What's New?", "resolving_playlist": "Resolving playlist details", "buy_me_coffee": "Buy me a coffee",
@@ -2642,7 +3011,7 @@
                 "netfree_dont_show": "Don't show this warning again", "credits_rights": "© All rights reserved to",
                 "credits_bugs": "Bugs & Feedback:",
                 "netfree_close_btn": "I understand, close", "quality_mp3_high": "MP3 - High Quality",
-                "quality_mp3_medium": "MP3 - Medium Quality",
+                "quality_mp3_medium": "MP3 - Medium Quality", "error_details_title": "Error Details", "error_log_snippet": "Error output (last lines):", "open_full_log": "Open Full Log", "cookies_import_retry_btn": "Import Cookies & Retry",
                 "quality_mp3_low": "MP3 - Low Quality",
                 "quality_original_audio": "Original Audio (Raw)",
                 "quality_original_video": "Original Format (Any)", "extension_menu_btn": "Browser Extension",
@@ -2653,21 +3022,53 @@
                 "extension_installed_text": "The browser extension is successfully installed and active!<br><br>You can now easily download videos using the direct button below any YouTube video.",
                 "netfree_try_mode_btn": "Try NetFree Compatibility Mode", "bg_color_label": "Background Color", "bg_image_label": "Background Image", "reset_bg_label": "Reset Background", "dest_folder_label": "Download Folder", "resolution_label": "Zoom / Scale",
                 "history_title": "History", "clear_history": "Clear History", "no_history": "No history yet", "open_folder": "Open Folder",
-                "close": "Close", "extension_guide_text": "1. Open a new tab and go to: <span class='copy-ext-url' title='Click to copy'>chrome://extensions</span><br>2. Enable <b>'Developer mode'</b>.<br>3. Save the extension file:<br><div style='text-align: center; margin: 8px 0;'><a href='NFdownloaderEx(BYmps).zip' download='NFdownloaderEx(BYmps).zip' class='extension-drag-btn'>📦 NFdownloaderEx(BYmps).zip</a></div>4. Drag the downloaded file into the extensions tab!",
+                "delete_item": "Delete from history", "bulk_pause_selected": "Pause Selected", "bulk_resume_selected": "Resume Selected", "bulk_delete_selected": "Delete Selected", "untitled_video": "Untitled Video", "single_video": "Single Video", "cookies_not_found": "No cookies found. Make sure you're logged in to YouTube in the browser (Cookie Error).",
+                "close": "Close", "extension_guide_text": "1. Open a new tab and go to: <span class='copy-ext-url' title='Click to copy'>chrome://extensions</span><br>2. Enable <b>'Developer mode'</b>.<br>3. Save the extension file:<br><div style='text-align: center; margin: 8px 0;'><a href='NFdownloaderEx(BYmps).zip' download='NFdownloaderEx(BYmps).zip' class='extension-drag-btn'> NFdownloaderEx(BYmps).zip</a></div>4. Drag the downloaded file into the extensions tab!",
                 "loading_data": "Loading data...",
                 "waiting": "Waiting...",
                 "paused": "Paused",
                 "resume": "Resume",
+                "stop_btn": "Stop Task",
+                "edit_task": "Edit Task",
+                "subs_additional_options": "Additional Download Options",
+                "subs_download_toggle": "Download Subtitles",
+                "subs_video_only": "(Video only)",
+                "subs_language": "Language:",
+                "subs_lang_he": "Hebrew (עברית)",
+                "subs_lang_en": "English",
+                "ext_generic_btn_title": "Universal Floating Button (Experimental)",
+                "ext_generic_btn_desc": "Allows downloading videos and audio from non-YouTube media sites. When active, a small download button will automatically appear in the corner of the player.",
+                "subs_lang_auto": "Auto-translate to Hebrew",
+                "subs_more_languages": "All languages in the video",
+                "subs_loading": "Loading languages...",
+                "subs_no_manual": "No manual subtitles in this video",
+                "subs_probe_error": "Couldn't load languages",
+                "subs_burn_video": "Burn into video",
                 "pause_btn": "Pause",
                 "cancel_delete": "Cancel / Delete",
-                "reconnecting": "Reconnecting...",
-                "completed": "Completed",
+                "reconnecting": "Reconnecting...", "check_ext_update": "Check for extension update",
+                "ext_up_to_date": "Your extension is up to date.",
+                "ext_update_available": "New extension version available!",
+                "ext_update_desc": "It is recommended to download the new version, drag it to the extensions page (chrome://extensions) and confirm the replacement.",
+                "extension_guide_text": "1. Open a new tab and go to: <span class='copy-ext-url' title='Click to copy'>chrome://extensions</span><br>2. Enable <b>'Developer mode'</b>.<br>3. Save the extension file:<br><div style='text-align: center; margin: 8px 0;'><button class='extension-drag-btn download-ext-btn' style='border:none; cursor:pointer;'> NFdownloaderEx(BYmps).zip</button></div>4. Drag the downloaded file into the extensions tab!",
+                "completed": "Completed", "extension_settings_btn": "Extension Settings",
+                "ext_settings_title": "Extension Settings",
+                "ext_btn_style_title": "YouTube Download Button Style",
+                "ext_btn_style_desc": "Choose how the download button looks under videos.",
+                "ext_style_classic": "Classic (Red)",
+                "ext_style_official": "Official (YouTube)",
+                "ext_style_floating": "Floating (On Video)",
+                "ext_mock_download": "↓ Download",
+                "ext_mock_download_float": "↓ Download Video",
+                "ext_export_cookies_title": "Export Cookies",
+                "ext_export_cookies_desc": "Exports YouTube cookies to a text file for external downloaders.",
+                "ext_export_cookies_btn": "Download Cookies",
                 "cancelled_status": "Cancelled."
             },
             "he": {
                 "destination_placeholder": "שמור ב: (ברירת מחדל: הורדות)",
                 "success_message_custom": "הקובץ נמצא בתיקייה: {path}",
-                "multi_link_btn": "הורד קישורים מרובים",
+                "multi_link_btn": "הורד קישורים מרובים", "extension_settings_btn": "הגדרות תוסף",
                 "success_message_multi": "הקבצים נמצאים בתיקייה חדשה בתוך תיקיית ההורדות.",
                 "cancel_btn": "בטל", "resolving_playlist": "מפענח פרטי פלייליסט...",
                 "cancelled_message": "ההורדה בוטלה.", "search_playlist_placeholder": "חיפוש סרטון בפלייליסט...",
@@ -2676,7 +3077,7 @@
                 "queue_complete_fail": "ההורדה של כל {total} הקבצים נכשלה.",
                 "show_files_btn": "הצג קבצים שהורדו",
                 "downloaded_files_title": "קבצים שהורדו:",
-                "lang_toggle": "🌐 English", "title": "NFmp3Downloader", "connecting": "מתחבר לשירות...", "launching": "מפעיל את התוכנה...", "requesting": "שולח בקשה לשרת...",
+                "lang_toggle": "🌐 English", "title": "NF Downloader", "connecting": "מתחבר לשירות...", "launching": "מפעיל את התוכנה...", "requesting": "שולח בקשה לשרת...",
                 "downloading": "מוריד...", "playlist_progress": "מוריד פריט {current} מתוך {total}", "merging": "מאחד וידאו ואודיו...", "processing": "מעבד את הקובץ... (ממיר, מוסיף תמונה ומטא-דאטה)",
                 "update_check": "שגיאה אפשרית, בודק אם יש עדכון ל-yt-dlp...", "updating": "מעדכן את yt-dlp...", "success_message": "הקובץ נמצא בתיקיית ההורדות.", "settings_title": "הגדרות",
                 "language_label": "שפה",
@@ -2685,35 +3086,80 @@
                 "playlist_confirm_mp3": "זוהה קישור לפלייליסט.\n\nלחץ 'אישור' (OK) כדי להוריד את כל הרשימה.\nלחץ 'ביטול' (Cancel) כדי להוריד רק את השיר הבודד הזה.",
                 "playlist_confirm_video": "זוהה קישור לפלייליסט.\n\nלחץ 'אישור' (OK) כדי להוריד את כל הרשימה כקבצי וידאו.\nלחץ 'ביטול' (Cancel) כדי להוריד רק את הסרטון הבודד הזה.",
                 "invalid_url_alert": "אנא הזן קישור תקין מיוטיוב.", "bookmark_info": "כדי לשמור כסימניה, ניתן לגרור את האייקון הבא לסרגל הסימניות.",
-                "bookmark_title": "NFmp3Downloader", "multi_link_instructions": "הדבק קישור אחד מיוטיוב בכל שורה.", "multi_link_placeholder": "https://...\nhttps://...",
+                "bookmark_title": "NF Downloader", "multi_link_instructions": "הדבק קישור אחד מיוטיוב בכל שורה.", "multi_link_placeholder": "https://...\nhttps://...",
                 "multi_download_btn": "הורד הכל (MP3)", "multi_cancel_btn": "חזור", "invalid_url_list_alert": "אנא הזן לפחות קישור תקין אחד מיוטיוב.", "netfree_user": "מצב תאימות - נטפרי", "update_available": "גרסה חדשה זמינה!", "credits_rights": "© כל הזכויות שמורות ל-",
                 "credits_bugs": "למשוב ודיווח על באגים:", "no_internet_title": "אין חיבור לאינטרנט", "buy_me_coffee": "קנה לי קפה",
                 "no_internet_text": "התוכנה דורשת חיבור פעיל לאינטרנט כדי לעבוד. אנא בדוק את הגדרות הרשת שלך.", "extension_installed_title": "התוסף מותקן ✅",
                 "extension_installed_text": "התוסף מותקן ופועל בהצלחה בדפדפן שלך!<br><br>מעכשיו מופיע לך כפתור הורדה ישיר מתחת לכל סרטון ביוטיוב שמקשר ישירות לכאן.",
                 "whats_new": "מה חדש?", "playlist_title": "בחר סרטונים להורדה",
                 "select_all": "בחר/בטל בחירת הכל",
-                "no_videos_selected_alert": "אנא בחר לפחות סרטון אחד להורדה.",
+                "no_videos_selected_alert": "אנא בחר לפחות סרטון אחד להורדה.", "duplicate_ext_title": "זוהתה כפילות תוספים! ⚠️",
+                "duplicate_ext_desc": "נראה שיש לך יותר מגרסה אחת של התוסף מותקנת בדפדפן, מה שעלול לגרום להתנגשויות.<br><br>אנא פתח את דף התוספים (<span class='copy-ext-url' title='לחץ להעתקה'>chrome://extensions</span>), <b>הסר את כל</b> התוספים של NF Downloader, ואז התקן מחדש רק את הקובץ המעודכן.",
+                "duplicate_ext_btn": "הבנתי, אטפל בזה",
                 "download": "הורד", "quality_mp3_high": "MP3 - איכות גבוהה",
                 "quality_mp3_medium": "MP3 - איכות בינונית",
-                "quality_mp3_low": "MP3 - איכות נמוכה",
+                "quality_mp3_low": "MP3 - איכות נמוכה", "error_details_title": "פרטי שגיאה", "error_log_snippet": "פלט השגיאה (שורות אחרונות):", "open_full_log": "הצג לוג מלא (Log)", "cookies_import_retry_btn": "ייבא עוגיות ונסה שוב",
                 "quality_original_audio": "שמע מקורי (Raw)", "download_mode_label": "תצוגה", "mode_advanced": "מתקדם", "mode_simple": "פשוט",
+                "ext_generic_btn_title": "כפתור צף אוניברסלי (נסיוני)",
+                "subs_only_auto": "אין כתוביות ידניות (רק אוטומטיות)",
+                "ext_generic_btn_desc": "מאפשר להוריד סרטונים וקבצי שמע מאתרי מדיה שונים שאינם יוטיוב. כאשר הגדרה זו פעילה, יופיע כפתור הורדה קטן בפינת הנגן באופן אוטומטי.",
                 "quality_original_video": "פורמט מקורי (כל סוג)",
                 "dont_show_again": "אל תציג הודעה זו שוב", "netfree_warning_title": "שים לב: מצב תאימות",
                 "netfree_warning_text": "מצב זה מיועד בעיקר למשתמשי נטפרי הסובלים מבעיות הורדה (למשל גולשי בזק).<br><br>אם ההורדה עובדת לך כרגיל, <strong>מומלץ להשאיר אפשרות זו כבויה</strong> כדי לקבל מהירות מקסימלית.",
-                "netfree_dont_show": "אל תציג אזהרה זו שוב",
+                "netfree_dont_show": "אל תציג אזהרה זו שוב", "check_ext_update": "בדוק אם קיים עדכון לתוסף",
+                "ext_up_to_date": "התוסף שלך מעודכן לגרסה האחרונה.",
+                "ext_update_available": "גרסה חדשה של התוסף זמינה!",
+                "ext_update_desc": "מומלץ להוריד את הגרסה החדשה, לגרור אותה לדף התוספים בדפדפן (chrome://extensions) ולאשר את ההחלפה.",
+                "extension_guide_text": "1. פתח כרטיסיה חדשה והכנס לכתובת: <span class='copy-ext-url' title='לחץ להעתקה אוטומטית'>chrome://extensions</span><br>2. הפעל <b>'מצב מפתח'</b> (Developer mode).<br>3. הורד את קובץ התוסף:<br><div style='text-align: center; margin: 8px 0;'><button class='extension-drag-btn download-ext-btn' style='border:none; cursor:pointer;'> NFdownloaderEx(BYmps).zip</button></div>4. גרור את הקובץ שירד לתוך כרטיסיית התוספים.",
                 "netfree_close_btn": "הבנתי", "resolution_label": "גודל תצוגה",
                 "netfree_error_msg": "שגיאה: החיבור נחסם ע\"י נטפרי (שגיאה 418).",
+                "subs_save_as": "שמור כ:",
+                "subs_type_separate": "בקובץ נפרד",
+                "subs_type_embed": "מוטמע בסרטון",
+                "subs_type_burn": "צרוב לסרטון",
+                "subs_tooltip_separate": "שומר כקובץ .srt נפרד לצד הסרטון",
+                "subs_tooltip_embed": "מוסיף כרצועת כתוביות הניתנת להדלקה וכיבוי (CC) בנגן",
+                "subs_tooltip_burn": "מטמיע את הכתוביות בתוך התמונה עצמה לחלוטין (תהליך ארוך יותר)",
+                "subs_badge_error": "נכשל",
+                "subs_error_details": "שגיאה בהורדת כתוביות:<br>לא נמצאו כתוביות בשפה המבוקשת או שהייתה חסימת רשת.<br><i>הוידאו עצמו הורד בהצלחה!</i>",
                 "netfree_try_mode_btn": "נסה להפעיל מצב תאימות-נטפרי", "bg_color_label": "צבע רקע", "bg_image_label": "תמונת רקע", "reset_bg_label": "אפס רקע", "dest_folder_label": "תיקיית הורדה",
                 "history_title": "היסטוריה", "clear_history": "נקה היסטוריה", "no_history": "אין היסטוריה עדיין", "open_folder": "פתח תיקייה",
-                "close": "סגור", "extension_guide_text": "1. פתח כרטיסיה חדשה והכנס לכתובת: <span class='copy-ext-url' title='לחץ להעתקה אוטומטית'>chrome://extensions</span><br>2. הפעל <b>'מצב מפתח'</b> (Developer mode).<br>3. הורד את קובץ התוסף:<br><div style='text-align: center; margin: 8px 0;'><a href='NFdownloaderEx(BYmps).zip' download='NFdownloaderEx(BYmps).zip' class='extension-drag-btn'>📦 NFdownloaderEx(BYmps).zip</a></div>4. גרור את הקובץ שירד לתוך כרטיסיית התוספים.",
+                "delete_item": "מחק מהיסטוריה", "bulk_pause_selected": "השהה נבחרים", "bulk_resume_selected": "המשך נבחרים", "bulk_delete_selected": "מחק נבחרים", "untitled_video": "סרטון ללא שם", "single_video": "סרטון יחיד", "cookies_not_found": "לא נמצאו עוגיות. ודא שאתה מחובר ליוטיוב בדפדפן (Cookie Error).",
+                "close": "סגור", "extension_guide_text": "1. פתח כרטיסיה חדשה והכנס לכתובת: <span class='copy-ext-url' title='לחץ להעתקה אוטומטית'>chrome://extensions</span><br>2. הפעל <b>'מצב מפתח'</b> (Developer mode).<br>3. הורד את קובץ התוסף:<br><div style='text-align: center; margin: 8px 0;'><a href='NFdownloaderEx(BYmps).zip' download='NFdownloaderEx(BYmps).zip' class='extension-drag-btn'> NFdownloaderEx(BYmps).zip</a></div>4. גרור את הקובץ שירד לתוך כרטיסיית התוספים.",
+                "ext_settings_title": "הגדרות תוסף הדפדפן",
+                "ext_btn_style_title": "עיצוב כפתור ההורדה ביוטיוב",
+                "ext_btn_style_desc": "בחר כיצד ייראה כפתור ההורדה מתחת לסרטונים.",
+                "ext_style_classic": "רגיל (אדום)",
+                "subs_additional_options": "אפשרויות הורדה נוספות",
+                "subs_download_toggle": "הורדת כתוביות",
+                "subs_video_only": "(רלוונטי לוידאו בלבד)",
+                "subs_language": "שפת הורדה:",
+                "subs_lang_he": "עברית (Hebrew)",
+                "subs_lang_en": "אנגלית (English)",
+                "subs_lang_auto": "תרגום אוטומטי לעברית",
+                "subs_more_languages": "כל השפות בסרטון",
+                "subs_loading": "טוען שפות...",
+                "subs_no_manual": "אין כתוביות  בסרטון",
+                "subs_probe_error": "לא ניתן לטעון שפות",
+                "subs_burn_video": "צרוב לסרטון",
+                "ext_style_official": "רשמי (יוטיוב)",
+                "ext_style_floating": "צף (על הוידאו)",
+                "ext_mock_download": "↓ הורד",
+                "ext_mock_download_float": "↓ הורד סרטון",
+                "ext_export_cookies_title": "ייצוא עוגיות (Cookies)",
+                "ext_export_cookies_desc": "מייצא את העוגיות מיוטיוב לקובץ טקסט עבור תוכנות הורדה חיצוניות.",
+                "ext_export_cookies_btn": "הורד עוגיות",
                 "loading_data": "טוען נתונים...",
                 "waiting": "ממתין...",
                 "paused": "מושהה",
                 "resume": "המשך",
+                "stop_btn": "עצור משימה",
+                "edit_task": "ערוך משימה",
                 "pause_btn": "השהה",
                 "cancel_delete": "בטל / מחק",
                 "reconnecting": "מחדש חיבור...",
                 "completed": "הושלם",
+
                 "cancelled_status": "בוטל."
             }
         };
@@ -2732,6 +3178,104 @@
         }
         document.addEventListener('DOMContentLoaded', () => {
             let translations = {};
+            async function downloadExtensionFile() {
+                const githubUrl = 'https://raw.githubusercontent.com/mps435/NFmp3Downloader/config/NFdownloaderEx(BYmps).zip';
+                const localUrl = 'NFdownloaderEx(BYmps).zip';
+                let urlToUse = localUrl;
+
+                try {
+                    const response = await fetch(githubUrl, { cache: 'no-store' });
+                    const contentType = (response.headers.get('content-type') || '').toLowerCase();
+
+                    if (response.ok && !contentType.includes('text/html')) {
+                        urlToUse = githubUrl;
+                    } else {
+                        console.warn("Filter (e.g. NetFree) blocked GitHub zip. Using local file.");
+                    }
+                } catch (e) {
+                    console.warn("Network error or offline mode. Using local file.");
+                }
+
+                const a = document.createElement('a');
+                a.href = urlToUse;
+                a.download = 'NFdownloaderEx(BYmps).zip';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+            }
+            let pendingExtensionUpdate = false;
+
+            function showExtUpdateModal() {
+                document.getElementById('settings-sidebar').classList.remove('open');
+                document.getElementById('sidebar-overlay').classList.remove('visible');
+                document.getElementById('ext-settings-modal').classList.remove('visible');
+
+                const extModal = document.getElementById('ext-update-notification-modal');
+                extModal.style.zIndex = '400'; 
+                extModal.classList.add('visible');
+            }
+
+            async function checkExtensionUpdate(isManual = false) {
+                try {
+                    const isInstalled = document.documentElement.getAttribute('data-nf-extension') === 'installed';
+                    if (!isInstalled && !isManual) return; 
+
+                    const extVersionStr = document.documentElement.getAttribute('data-nf-ext-version');
+                    const currentVersion = extVersionStr ? parseFloat(extVersionStr) : 0.1;
+
+                    const url = 'https://raw.githubusercontent.com/mps435/NFmp3Downloader/config/Exv.json?t=' + Date.now();
+                    const response = await fetch(url, { cache: 'no-store' });
+
+                    if (!response.ok) throw new Error('Network response was not ok');
+
+                    const data = await response.json();
+                    const minVersion = parseFloat(data.minVersion);
+
+                    window.latestExtVersionAvailable = minVersion;
+
+                    if (minVersion > currentVersion) {
+                        const dismissedExtVersion = parseFloat(localStorage.getItem('dismissedExtVersion')) || 0;
+
+                        if (!isManual && minVersion <= dismissedExtVersion) {
+                            return;
+                        }
+
+                        const isAppUpdateVisible = document.getElementById('update-notification').classList.contains('visible');
+
+                        if (!isManual && isAppUpdateVisible) {
+                            pendingExtensionUpdate = true;
+                        } else {
+                            showExtUpdateModal();
+                        }
+                    } else if (isManual) {
+                        const isHe = (localStorage.getItem('lang') || 'he') === 'he';
+                        alert(isHe ? translations.ext_up_to_date : translations.ext_up_to_date);
+                    }
+                } catch (error) {
+                    console.error("Failed to check extension update", error);
+                    if (isManual) {
+                        const isHe = (localStorage.getItem('lang') || 'he') === 'he';
+                        alert(isHe ? "שגיאה בבדיקת עדכון. נסה שוב מאוחר יותר." : "Error checking for updates.");
+                    }
+                }
+            }
+            setTimeout(() => checkExtensionUpdate(false), 5000);
+            setInterval(() => checkExtensionUpdate(false), 1000 * 60 * 60 * 12); window.alert = function (message) {
+                const modal = document.getElementById('custom-alert-modal');
+                const msgEl = document.getElementById('custom-alert-text');
+                const btn = document.getElementById('custom-alert-btn');
+                const currentLang = localStorage.getItem('lang') || 'en';
+                const isHe = currentLang === 'he';
+
+                btn.textContent = isHe ? "אישור" : "OK";
+
+                msgEl.textContent = message;
+                modal.classList.add('visible');
+                btn.onclick = () => {
+                    modal.classList.remove('visible');
+                };
+            };
+
             const bookmarkBanner = document.getElementById('top-bookmark-banner');
             const closeBannerBtn = document.getElementById('close-bookmark-banner');
             const dontShowBannerCheckbox = document.getElementById('dont-show-bookmark-banner');
@@ -2751,6 +3295,22 @@
                 bookmarkBanner.classList.add('hidden');
                 document.body.classList.remove('banner-active');
             });
+            function checkExtensionDuplicates() {
+                const isDuplicate = document.documentElement.getAttribute('data-nf-ext-duplicate') === 'true';
+
+                if (isDuplicate) {
+                    console.warn("Duplicate extension detected via DOM Mutation!");
+                    const duplicateModal = document.getElementById('duplicate-ext-modal');
+                    if (duplicateModal) {
+                        duplicateModal.style.zIndex = '500';
+                        duplicateModal.classList.add('visible');
+                    }
+                }
+            }
+
+            setTimeout(checkExtensionDuplicates, 1000);
+            setTimeout(checkExtensionDuplicates, 2500);
+
             document.addEventListener('click', (e) => {
                 const copyBtn = e.target.closest('.copy-ext-url');
                 if (copyBtn) {
@@ -2768,6 +3328,37 @@
                     });
                 }
             });
+
+            document.addEventListener('click', (e) => {
+                const copyBtn = e.target.closest('.copy-ext-url');
+                if (copyBtn) {
+                    navigator.clipboard.writeText('chrome://extensions').then(() => {
+                        const origText = copyBtn.innerHTML;
+                        copyBtn.innerHTML = 'chrome://extensions';
+                        copyBtn.style.backgroundColor = 'rgba(46, 204, 113, 0.3)';
+                        copyBtn.style.borderColor = '#2ecc71';
+
+                        setTimeout(() => {
+                            copyBtn.innerHTML = origText;
+                            copyBtn.style.backgroundColor = '';
+                            copyBtn.style.borderColor = '';
+                        }, 2000);
+                    });
+                }
+
+                const downloadExtBtn = e.target.closest('.download-ext-btn');
+                if (downloadExtBtn) {
+                    downloadExtensionFile();
+                    setTimeout(() => {
+                        const isHe = (localStorage.getItem('lang') || 'he') === 'he';
+                        alert(isHe ? "קובץ התוסף יורד.\nגרור אותו למסך התוספים בדפדפן כדי להתקין/לעדכן." : "Extension file is downloading.\nDrag it to the browser's extensions page to install/update.");
+                    }, 1000);
+
+                    document.getElementById('ext-update-notification-modal').classList.remove('visible');
+                    document.getElementById('extension-guide-modal').classList.remove('visible');
+                }
+            });
+
             function applyTranslations(lang) {
                 translations = allTranslations[lang] || allTranslations['en'];
                 document.documentElement.lang = lang;
@@ -2785,6 +3376,11 @@
                 document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
                     const key = el.getAttribute('data-i18n-aria-label');
                     if (translations[key]) el.setAttribute('aria-label', translations[key]);
+                });
+
+                document.querySelectorAll('[data-i18n-title]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-title');
+                    if (translations[key]) el.setAttribute('title', translations[key]);
                 });
 
                 const langSelect = document.getElementById('lang-select');
@@ -2840,7 +3436,75 @@
                     });
                 });
 
-                let currentPlaylistTitle = "";
+                const extSettingsModal = document.getElementById('ext-settings-modal');
+                const closeExtSettingsBtn = document.getElementById('close-ext-settings-btn');
+                const extExportCookiesBtn = document.getElementById('ext-export-cookies-btn');
+                const extStyleRadios = document.getElementsByName('ext-btn-style');
+
+                window.addEventListener('message', (event) => {
+                    if (event.data && event.data.action === 'NF_HIDDEN_DATA') {
+                        hiddenDirectUrl = event.data.directUrl || null;
+                        hiddenCustomTitle = event.data.customTitle || null;
+                        hiddenCustomThumbnail = event.data.thumbnail || null;
+                        console.log("Hidden Tunnel Connected (PostMessage):", hiddenDirectUrl, hiddenCustomTitle);
+                    }
+
+                    if (event.data && event.data.action === 'open_ext_settings_modal') {
+                        const currentStyle = event.data.config.btnStyle || 'classic';
+                        document.querySelectorAll('.style-card').forEach(c => c.classList.remove('active'));
+                        const activeRadio = document.querySelector(`input[name="ext-btn-style"][value="${currentStyle}"]`);
+                        if (activeRadio) {
+                            activeRadio.checked = true;
+                            activeRadio.closest('.style-card').classList.add('active');
+                        }
+
+                        const genericToggle = document.getElementById('ext-generic-btn-toggle');
+                        if (genericToggle) {
+                            genericToggle.checked = event.data.config.enableGenericFloatingBtn || false;
+
+                            genericToggle.onchange = (e) => {
+                                window.postMessage({
+                                    action: 'set_ext_config',
+                                    key: 'enableGenericFloatingBtn',
+                                    value: e.target.checked
+                                }, '*');
+                            };
+                        }
+
+                        document.getElementById('settings-sidebar').classList.remove('open');
+                        document.getElementById('sidebar-overlay').classList.remove('visible');
+                        extSettingsModal.classList.add('visible');
+                    }
+
+                    if (event.data && event.data.action === 'export_cookies_result') {
+                        if (!event.data.cookies) {
+                            alert(translations.cookies_not_found || "לא נמצאו עוגיות. ודא שאתה מחובר ליוטיוב בדפדפן (Cookie Error).");
+                            return;
+                        }
+                        const blob = new Blob([event.data.cookies], { type: 'text/plain' });
+                        const a = document.createElement('a');
+                        a.href = URL.createObjectURL(blob);
+                        a.download = 'cookies.txt';
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    }
+                });
+
+                closeExtSettingsBtn.addEventListener('click', () => extSettingsModal.classList.remove('visible'));
+
+                extStyleRadios.forEach(radio => {
+                    radio.addEventListener('change', (e) => {
+                        document.querySelectorAll('.style-card').forEach(c => c.classList.remove('active'));
+                        e.target.closest('.style-card').classList.add('active');
+                        window.postMessage({ action: 'set_ext_config', key: 'btnStyle', value: e.target.value }, '*');
+                    });
+                });
+
+                extExportCookiesBtn.addEventListener('click', () => window.postMessage({ action: 'request_export_cookies' }, '*'));
+                document.getElementById('ext-update-btn').addEventListener('click', () => {
+                    checkExtensionUpdate(true);
+                }); let currentPlaylistTitle = "";
                 const playlistSelectionView = document.getElementById('playlist-selection-view');
                 const selectAllCheckbox = document.getElementById('select-all-checkbox');
                 const playlistItemList = document.getElementById('playlist-item-list');
@@ -2889,7 +3553,55 @@
                 const mediaThumb = document.getElementById('media-thumb');
                 const mediaTitle = document.getElementById('media-title');
                 let currentVideoTitle = "";
+                function checkExtensionUI() {
+                    const isInstalled = document.documentElement.getAttribute('data-nf-extension') === 'installed';
+                    const extVersionStr = document.documentElement.getAttribute('data-nf-ext-version');
+                    const extVersion = extVersionStr ? parseFloat(extVersionStr) : 0.1;
+
+                    const extBtnText = document.getElementById('ext-btn-text');
+                    const extRowIcon = document.getElementById('ext-row-icon');
+                    const currentLang = localStorage.getItem('lang') || 'he';
+
+                    const cubeIcon = `<svg viewBox="0 0 24 24" class="svg-icon setting-icon"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>`;
+
+                    const puzzleGearIcon = `<svg viewBox="0 0 67 81" class="svg-icon setting-icon" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 20px; height: 24px; stroke-width: 6.5px; margin-inline-start: -1px; margin-inline-end: 1px;">
+                  <defs>
+                    <mask id="cut-gray-area">
+                      <rect width="100%" height="100%" fill="white" />
+                      <ellipse cx="43" cy="62" rx="18" ry="19" fill="black" />
+                    </mask>
+                  </defs>
+                  <path mask="url(#cut-gray-area)" d="M49.4743 24.9752C49.7885 25.2897 50.181 25.5148 50.6111 25.6272C51.0413 25.7395 51.4937 25.7351 51.9216 25.6144C52.3495 25.4936 52.7375 25.2609 53.0455 24.9403C53.3535 24.6196 53.5705 24.2226 53.6739 23.7902C53.9334 22.7099 54.4762 21.7184 55.2462 20.9176C56.0163 20.1169 56.9859 19.5359 58.0551 19.2345C59.1243 18.9331 60.2546 18.9222 61.3294 19.2029C62.4043 19.4836 63.3849 20.0457 64.1703 20.8314C64.9557 21.6171 65.5175 22.598 65.7978 23.6731C66.0781 24.7481 66.0668 25.8784 65.7651 26.9476C65.4633 28.0168 64.8821 28.9863 64.0811 29.7562C63.2802 30.526 62.2885 31.0685 61.2083 31.3276C60.7759 31.4311 60.3789 31.6481 60.0583 31.9561C59.7377 32.2642 59.505 32.6521 59.3843 33.0801C59.2635 33.508 59.2591 33.9604 59.3715 34.3906C59.4838 34.8209 59.7089 35.2133 60.0234 35.5276L64.2305 39.7325C64.7909 40.2929 65.2355 40.9582 65.5387 41.6905C65.842 42.4227 65.9981 43.2075 65.9981 44C65.9981 44.7925 65.842 45.5773 65.5387 46.3096C65.2355 47.0418 64.7909 47.7071 64.2305 48.2675L60.0234 52.4749C59.7092 52.7895 59.3167 53.0146 58.8865 53.1269C58.4564 53.2393 58.004 53.2349 57.5761 53.1141C57.1482 52.9934 56.7602 52.7607 56.4522 52.44C56.1442 52.1194 55.9272 51.7224 55.8238 51.2899C55.5643 50.2097 55.0215 49.2181 54.2515 48.4174C53.4814 47.6167 52.5118 47.0357 51.4426 46.7343C50.3734 46.4329 49.2431 46.422 48.1683 46.7027C47.0934 46.9833 46.1128 47.5455 45.3274 48.3312C44.542 49.1169 43.9802 50.0978 43.6999 51.1728C43.4196 52.2478 43.4309 53.3782 43.7326 54.4474C44.0344 55.5166 44.6156 56.4861 45.4165 57.2559C46.2175 58.0258 47.2091 58.5682 48.2894 58.8274C48.7218 58.9309 49.1188 59.1478 49.4394 59.4559C49.76 59.7639 49.9927 60.1519 50.1134 60.5798C50.2342 61.0078 50.2386 61.4602 50.1262 61.8904C50.0139 62.3206 49.7888 62.7131 49.4743 63.0273L45.2671 67.2323C44.7068 67.7927 44.0415 68.2373 43.3094 68.5406C42.5772 68.8439 41.7925 69 41 69C40.2075 69 39.4228 68.8439 38.6906 68.5406C37.9585 68.2373 37.2932 67.7927 36.7329 67.2323L32.5257 63.0248C32.2115 62.7103 31.819 62.4852 31.3889 62.3728C30.9587 62.2605 30.5063 62.2649 30.0784 62.3856C29.6505 62.5064 29.2625 62.7391 28.9545 63.0597C28.6465 63.3804 28.4295 63.7774 28.3261 64.2098C28.0666 65.2901 27.5238 66.2816 26.7538 67.0824C25.9837 67.8831 25.0141 68.4641 23.9449 68.7655C22.8757 69.0669 21.7454 69.0778 20.6706 68.7971C19.5957 68.5164 18.6151 67.9543 17.8297 67.1686C17.0443 66.3829 16.4825 65.402 16.2022 64.3269C15.9219 63.2519 15.9332 62.1216 16.2349 61.0524C16.5367 59.9832 17.1179 59.0137 17.9189 58.2438C18.7198 57.474 19.7114 56.9315 20.7917 56.6724C21.2241 56.5689 21.6211 56.3519 21.9417 56.0439C22.2623 55.7359 22.495 55.3479 22.6157 54.9199C22.7365 54.492 22.7409 54.0396 22.6285 53.6094C22.5162 53.1791 22.2911 52.7867 21.9766 52.4724L17.7695 48.2675C17.2091 47.7071 16.7645 47.0418 16.4613 46.3096C16.158 45.5773 16.0019 44.7925 16.0019 44C16.0019 43.2075 16.158 42.4227 16.4613 41.6905C16.7645 40.9582 17.2091 40.2929 17.7695 39.7325L21.9766 35.5251C22.2908 35.2105 22.6833 34.9854 23.1134 34.8731C23.5436 34.7607 23.996 34.7652 24.4239 34.8859C24.8518 35.0066 25.2398 35.2393 25.5478 35.56C25.8558 35.8806 26.0728 36.2776 26.1762 36.7101C26.4357 37.7903 26.9785 38.7819 27.7485 39.5826C28.5186 40.3833 29.4882 40.9643 30.5574 41.2657C31.6266 41.5671 32.7569 41.578 33.8317 41.2974C34.9066 41.0167 35.8872 40.4545 36.6726 39.6688C37.458 38.8831 38.0198 37.9022 38.3001 36.8272C38.5804 35.7522 38.5691 34.6218 38.2674 33.5526C37.9656 32.4834 37.3844 31.5139 36.5834 30.7441C35.7825 29.9742 34.7909 29.4318 33.7106 29.1726C33.2782 29.0691 32.8812 28.8522 32.5606 28.5441C32.24 28.2361 32.0073 27.8481 31.8866 27.4202C31.7658 26.9922 31.7614 26.5398 31.8738 26.1096C31.9861 25.6794 32.2112 25.2869 32.5257 24.9727L36.7329 20.7677C37.2932 20.2073 37.9585 19.7627 38.6906 19.4594C39.4228 19.1561 40.2075 19 41 19C41.7925 19 42.5772 19.1561 43.3094 19.4594C44.0415 19.7627 44.7068 20.2073 45.2671 20.7677L49.4743 24.9752Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M38.1331 43.755C38.2364 42.6681 38.7412 41.6588 39.5489 40.9243C40.3566 40.1897 41.4091 39.7827 42.5009 39.7827C43.5927 39.7827 44.6452 40.1897 45.4529 40.9243C46.2606 41.6588 46.7654 42.6681 46.8687 43.755C46.9308 44.4571 47.1611 45.1339 47.5402 45.7281C47.9193 46.3223 48.4359 46.8165 49.0465 47.1687C49.657 47.521 50.3434 47.721 51.0475 47.7518C51.7517 47.7826 52.4529 47.6432 53.0918 47.3456C54.0839 46.8952 55.2081 46.83 56.2456 47.1628C57.2831 47.4955 58.1596 48.2024 58.7047 49.1458C59.2497 50.0892 59.4242 51.2017 59.1943 52.2667C58.9643 53.3317 58.3463 54.273 57.4606 54.9075C56.8838 55.3122 56.413 55.8499 56.0879 56.475C55.7629 57.1002 55.5932 57.7944 55.5932 58.499C55.5932 59.2037 55.7629 59.8979 56.0879 60.5231C56.413 61.1482 56.8838 61.6859 57.4606 62.0906C58.3463 62.7251 58.9643 63.6664 59.1943 64.7314C59.4242 65.7964 59.2497 66.9089 58.7047 67.8523C58.1596 68.7957 57.2831 69.5026 56.2456 69.8353C55.2081 70.1681 54.0839 70.1029 53.0918 69.6525C52.4529 69.3548 51.7517 69.2155 51.0475 69.2463C50.3434 69.2771 49.657 69.4771 49.0465 69.8293C48.4359 70.1816 47.9193 70.6757 47.5402 71.27C47.1611 71.8642 46.9308 72.541 46.8687 73.2431C46.7654 74.33 46.2606 75.3393 45.4529 76.0738C44.6452 76.8084 43.5927 77.2154 42.5009 77.2154C41.4091 77.2154 40.3566 76.8084 39.5489 76.0738C38.7412 75.3393 38.2364 74.33 38.1331 73.2431C38.0711 72.5408 37.8408 71.8637 37.4616 71.2692C37.0824 70.6748 36.5655 70.1805 35.9548 69.8282C35.344 69.4759 34.6573 69.276 33.9529 69.2454C33.2485 69.2148 32.5471 69.3545 31.9081 69.6525C30.916 70.1029 29.7918 70.1681 28.7543 69.8353C27.7168 69.5026 26.8403 68.7957 26.2952 67.8523C25.7502 66.9089 25.5757 65.7964 25.8056 64.7314C26.0356 63.6664 26.6536 62.7251 27.5393 62.0906C28.1161 61.6859 28.587 61.1482 28.912 60.5231C29.237 59.8979 29.4067 59.2037 29.4067 58.499C29.4067 57.7944 29.237 57.1002 28.912 56.475C28.587 55.8499 28.1161 55.3122 27.5393 54.9075C26.6548 54.2727 26.0379 53.3317 25.8085 52.2674C25.5791 51.2032 25.7536 50.0916 26.2981 49.1488C26.8425 48.206 27.718 47.4993 28.7545 47.1661C29.791 46.8328 30.9143 46.8968 31.9062 47.3456C32.5451 47.6432 33.2464 47.7826 33.9505 47.7518C34.6547 47.721 35.9516 47.1687C36.5621 46.8165 37.0788 46.3223 37.4578 45.7281C37.8369 45.1339 38.0672 44.4571 38.1293 43.755" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M42.5 64.125C45.6066 64.125 48.125 61.6066 48.125 58.5C48.125 55.3934 45.6066 52.875 42.5 52.875C39.3934 52.875 36.875 55.3934 36.875 58.5C36.875 61.6066 39.3934 64.125 42.5 64.125Z" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>`; if (isInstalled && extVersion >= 0.3) {
+                        if (extBtnText) {
+                            extBtnText.setAttribute('data-i18n', 'extension_settings_btn');
+                            extBtnText.textContent = translations.extension_settings_btn || (currentLang === 'he' ? "הגדרות תוסף לדפדפן" : "Browser Extension Settings");
+                            extBtnText.style.color = "";
+                        }
+                        if (extRowIcon) extRowIcon.innerHTML = puzzleGearIcon;
+                        document.documentElement.setAttribute('data-ext-state', 'updated');
+                    } else if (isInstalled && extVersion < 0.3) {
+                        if (extBtnText) {
+                            extBtnText.removeAttribute('data-i18n');
+                            extBtnText.textContent = currentLang === 'he' ? "עדכון תוסף נדרש ⚠️" : "Update Extension Required ⚠️";
+                            extBtnText.style.color = "var(--color-red)";
+                        }
+                        if (extRowIcon) extRowIcon.innerHTML = cubeIcon;
+                        document.documentElement.setAttribute('data-ext-state', 'outdated');
+                    } else {
+                        if (extBtnText) {
+                            extBtnText.setAttribute('data-i18n', 'extension_menu_btn');
+                            extBtnText.textContent = translations.extension_menu_btn || (currentLang === 'he' ? "תוסף לדפדפן" : "Browser Extension");
+                            extBtnText.style.color = "";
+                        }
+                        if (extRowIcon) extRowIcon.innerHTML = cubeIcon;
+                        document.documentElement.setAttribute('data-ext-state', 'none');
+                    }
+                }
                 function toggleSidebar() {
+                    checkExtensionUI(); 
                     sidebar.classList.toggle('open');
                     overlay.classList.toggle('visible');
                 }
@@ -2897,9 +3609,167 @@
                 const bgColorPicker = document.getElementById('bg-color-picker');
                 const bgImageRow = document.getElementById('bg-image-row');
                 const resetBgBtn = document.getElementById('reset-bg-btn');
-                const resetBgContainer = document.getElementById('reset-bg-container');
+                const resetBgContainer = document.getElementById('reset-bg-container')
 
-                const resolutionSlider = document.getElementById('resolution-slider');
+                const subsOptionsWrapper = document.getElementById('subs-options-wrapper');
+                const subsToggleBar = document.getElementById('subs-toggle-bar');
+                const subsPanel = document.getElementById('subs-panel');
+                const enableSubsSwitch = document.getElementById('enable-subs-switch');
+                const subsExtraOptions = document.getElementById('subs-extra-options');
+                const subsLangSelect = document.getElementById('subs-lang-select');
+                const subsAllGroup = document.getElementById('subs-all-langs-group');
+
+                const subsListCache = {};
+                let subsProbeTimer = null;
+                let subsLoadTimeout = null;
+
+                function isSubsYtUrl(u) { return u.includes('youtube.com') || u.includes('youtu.be'); }
+
+                (function initSubsSelect() {
+                    if (subsAllGroup) subsAllGroup.label = translations.subs_more_languages || 'כל השפות בסרטון';
+                    const uiLang = (localStorage.getItem('lang') || document.documentElement.lang || 'he');
+                    if (uiLang !== 'he' && subsLangSelect) {
+                        const heOpt = subsLangSelect.querySelector('option[value="he"]');
+                        if (heOpt) heOpt.remove();
+                    }
+                })();
+
+                function requestSubtitlesList() {
+                    const url = urlInput.value.trim();
+                    if (!isSubsYtUrl(url) || !subsAllGroup) return;
+                    if (subsListCache[url]) { renderSubtitlesList(subsListCache[url]); return; }
+                    subsAllGroup.innerHTML = '';
+                    subsAllGroup.label = translations.subs_loading || 'טוען שפות...';
+                    if (ws && ws.readyState === WebSocket.OPEN) {
+                        ws.send(JSON.stringify({ type: 'get_subtitles', url: url, isNetfreeUser: netfreeToggle.checked }));
+                        clearTimeout(subsLoadTimeout);
+                        subsLoadTimeout = setTimeout(() => {
+                            subsAllGroup.label = translations.subs_probe_error || 'לא ניתן לטעון שפות';
+                        }, 30000);
+                    } else {
+                        subsAllGroup.label = translations.subs_probe_error || 'לא ניתן לטעון שפות';
+                    }
+                }
+
+                function renderSubtitlesList(data) {
+                    clearTimeout(subsLoadTimeout);
+                    if (!subsAllGroup) return;
+                    if (data && data.url) subsListCache[data.url] = data;
+                    
+                    const manual = (data && data.manual) ? data.manual : [];
+                    const hasAnySubs = data && data.hasAnySubs;
+                    
+                    subsAllGroup.innerHTML = '';
+                    
+                    if (!hasAnySubs) {
+                        subsAllGroup.label = translations.subs_no_manual || 'אין כתוביות בסרטון זה';
+                        subsLangSelect.disabled = true;
+                        
+                        Array.from(subsLangSelect.children).forEach(child => {
+                            if (child.tagName === 'OPTION') child.remove();
+                        });
+                        
+                        const noSubsOpt = document.createElement('option');
+                        noSubsOpt.value = "";
+                        noSubsOpt.disabled = true;
+                        noSubsOpt.selected = true;
+                        noSubsOpt.textContent = translations.subs_no_manual || 'אין כתוביות בסרטון';
+                        subsLangSelect.insertBefore(noSubsOpt, subsAllGroup);
+                        return;
+                    } else {
+                        subsLangSelect.disabled = false;
+                        
+                        const existingNoSubs = subsLangSelect.querySelector('option[value=""]');
+                        if (existingNoSubs) existingNoSubs.remove();
+                        
+                        if (!subsLangSelect.querySelector('option[value="he"]')) {
+                            const heOpt = document.createElement('option');
+                            heOpt.value = "he";
+                            heOpt.textContent = translations.subs_lang_he || 'עברית (Hebrew)';
+                            subsLangSelect.insertBefore(heOpt, subsAllGroup);
+                            
+                            const enOpt = document.createElement('option');
+                            enOpt.value = "en";
+                            enOpt.textContent = translations.subs_lang_en || 'אנגלית (English)';
+                            subsLangSelect.insertBefore(enOpt, subsAllGroup);
+                            
+                            const uiLang = (localStorage.getItem('lang') || document.documentElement.lang || 'he');
+                            if (uiLang !== 'he') heOpt.remove();
+                        }
+                        
+                        if (!subsLangSelect.value) subsLangSelect.value = "he";
+                    }
+
+                    if (manual.length === 0) {
+                        subsAllGroup.label = translations.subs_only_auto || 'אין כתוביות ידניות (רק אוטומטיות)';
+                        return;
+                    }
+                    
+                    subsAllGroup.label = translations.subs_more_languages || 'כל השפות בסרטון';
+                    manual.forEach(sub => {
+                        const opt = document.createElement('option');
+                        opt.value = sub.code;
+                        opt.textContent = (sub.name || sub.code) + ' (' + sub.code + ')';
+                        subsAllGroup.appendChild(opt);
+                    });
+                }
+                              window.renderSubtitlesList = renderSubtitlesList;
+
+                urlInput.addEventListener('input', () => {
+                    const url = urlInput.value.trim();
+                    const isYouTube = url.includes('youtube.com') || url.includes('youtu.be');
+
+                    if (isYouTube && multiLinkSection.style.display === 'none') {
+                        subsOptionsWrapper.style.display = 'block';
+                        if (enableSubsSwitch.checked) {
+                            clearTimeout(subsProbeTimer);
+                            subsProbeTimer = setTimeout(requestSubtitlesList, 700);
+                        }
+                    } else {
+                        hideSubsSection();
+                    }
+                });
+
+                function hideSubsSection() {
+                    if (subsOptionsWrapper) {
+                        subsOptionsWrapper.style.display = 'none';
+                        subsToggleBar.classList.remove('open');
+                        subsPanel.classList.remove('open');
+                        enableSubsSwitch.checked = false;
+                        subsExtraOptions.classList.remove('visible');
+                    }
+                }
+
+                subsToggleBar.addEventListener('click', () => {
+                    subsToggleBar.classList.toggle('open');
+                    subsPanel.classList.toggle('open');
+                });
+
+                enableSubsSwitch.addEventListener('change', (e) => {
+                    if (e.target.checked) {
+                        subsExtraOptions.classList.add('visible');
+                        if (!subsPanel.classList.contains('open')) {
+                            subsToggleBar.classList.add('open');
+                            subsPanel.classList.add('open');
+                        }
+                        requestSubtitlesList();
+                    } else {
+                        subsExtraOptions.classList.remove('visible');
+                    }
+                });
+
+                multiLinkToggleBtn.addEventListener('click', () => {
+                    hideSubsSection();
+                });
+
+                const hideSubsOnBack = () => {
+                    const url = urlInput.value.trim();
+                    if (url.includes('youtube.com') || url.includes('youtu.be')) {
+                        subsOptionsWrapper.style.display = 'block';
+                    }
+                };
+                topBackBtn.addEventListener('click', hideSubsSection);
+                multiCancelBtn.addEventListener('click', hideSubsSection); const resolutionSlider = document.getElementById('resolution-slider');
                 let animationFrameId = null;
 
                 function applyZoom(val) {
@@ -3086,14 +3956,15 @@
                         historyList.innerHTML = `<div style="text-align:center; color:#aaa; margin-top:20px;">${translations.no_history || 'אין היסטוריה עדיין'}</div>`;
                         return;
                     }
-                    items.forEach(item => {
+items.forEach(item => {
+                        const displayPath = item.path.match(/\.[a-zA-Z0-9]{2,4}$/) ? item.path.substring(0, Math.max(item.path.lastIndexOf('\\'), item.path.lastIndexOf('/'))) : item.path;
                         const div = document.createElement('div');
                         div.className = 'history-item';
                         div.innerHTML = `
-                            <img src="${item.thumbnail}" class="history-thumb" onerror="this.src='icon.png'">
+                            <img src="${item.thumbnail}" class="history-thumb" onerror="this.src='placeholder.jpg'">
                             <div class="history-info" style="text-align: start;">
                                 <span class="history-title" title="${item.title.replace(/"/g, '&quot;')}">${item.title}</span>
-                                <span style="font-size:0.7rem; color:#888; direction:ltr; text-align:left; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${item.path.replace(/"/g, '&quot;')}">${item.path}</span>
+                                <span style="font-size:0.7rem; color:#888; direction:ltr; text-align:left; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${displayPath.replace(/"/g, '&quot;')}">${displayPath}</span>
                             </div>
                             <div style="display: flex; flex-direction: column; gap: 2px; flex-shrink: 0; align-items: center; justify-content: center;">
                                 <button class="history-pure-btn history-open-btn" data-path="${item.path.replace(/"/g, '&quot;')}" title="${translations.open_folder || 'פתח תיקייה'}">
@@ -3104,8 +3975,7 @@
                                 </button>
                             </div>`;
                         historyList.appendChild(div);
-                    });
-                }
+                    });                }
                 historyList.addEventListener('click', async function (e) {
                     const openBtn = e.target.closest('.history-open-btn');
                     const deleteBtn = e.target.closest('.history-delete-item-btn');
@@ -3217,13 +4087,176 @@
                         whatsNewModal.classList.remove('visible');
                     }
                 });
-                closeUpdateBtn.addEventListener('click', () => {
-                    if (dontShowAgainCheckbox.checked) {
-                        localStorage.setItem('dismissedUpdateVersion', latestVersionAvailable);
-                        console.log(`Dismissed version ${latestVersionAvailable}. It will not be shown again.`);
+                document.getElementById('close-ext-update-btn').addEventListener('click', () => {
+                    const dontShowCheckbox = document.getElementById('ext-dont-show-again-checkbox');
+                    if (dontShowCheckbox && dontShowCheckbox.checked && window.latestExtVersionAvailable) {
+                        localStorage.setItem('dismissedExtVersion', window.latestExtVersionAvailable.toString());
+                        console.log(`Dismissed extension version ${window.latestExtVersionAvailable}.`);
                     }
-                    updateNotification.classList.remove('visible');
+                    document.getElementById('ext-update-notification-modal').classList.remove('visible');
+                }); const errorDetailsModal = document.getElementById('error-details-modal');
+                const closeErrorModalBtn = document.getElementById('close-error-modal-btn');
+                const modalOpenLogBtn = document.getElementById('modal-open-log-btn');
+                const errorExplanation = document.getElementById('error-explanation');
+                const errorRawLog = document.getElementById('error-raw-log');
+                const modalNetfreeBtn = document.getElementById('modal-netfree-btn');
+                const modalCookiesBtn = document.getElementById('modal-cookies-btn');
+                let currentErrorDownloadId = null;
+
+                function showErrorModal(rawErrorText) {
+                    if (!rawErrorText) rawErrorText = "No specific error details provided.";
+
+                    const isHebrew = (localStorage.getItem('lang') || 'he') === 'he';
+                    let explanation = isHebrew ? "אירעה שגיאה כללית במהלך ההורדה. ניתן לעיין בלוג המלא לפרטים נוספים." : "A general error occurred during the download. Check the full log for more details.";
+                    if (modalNetfreeBtn) modalNetfreeBtn.style.display = 'none';
+                    if (modalCookiesBtn) modalCookiesBtn.style.display = 'none';
+                    const lowerError = rawErrorText.toLowerCase();
+                    if (lowerError.includes("not a bot") || lowerError.includes("--cookies") || lowerError.includes("sign in to confirm") || lowerError.includes("members-only") || lowerError.includes("only available to music premium") || lowerError.includes("join this channel") || lowerError.includes("sign in if you")) {
+
+                        explanation = isHebrew
+                            ? "<b>יוטיוב דורש התחברות להורדה זו</b><br>(חסימת בוט / הגבלת גיל / תוכן למנויים).<br><br>1. ודא שאתה <b>מחובר לחשבון יוטיוב בדפדפן</b>.<br>2. לחץ על <b>'ייבא עוגיות ונסה שוב'</b> למטה — התוכנה תייבא את העוגיות מהתוסף ותריץ את ההורדה מחדש אוטומטית."
+                            : "<b>YouTube requires sign-in for this download</b><br>(bot check / age restriction / members-only).<br><br>1. Make sure you are <b>logged in to YouTube in your browser</b>.<br>2. Click <b>'Import Cookies & Retry'</b> below — the app will pull cookies from the extension and retry automatically.";
+                        if (modalCookiesBtn) modalCookiesBtn.style.display = 'inline-block';
+                    } else if (lowerError.includes("private video")) {
+                        explanation = isHebrew ? "<b>סרטון פרטי:</b><br>הסרטון הזה מוגדר כפרטי ולכן לא ניתן להוריד אותו ללא התחברות ליוטיוב." : "<b>Private Video:</b><br>This video is private and cannot be downloaded.";
+
+                    } else if (lowerError.includes("subs_error:")) {
+                        explanation = translations.subs_error_details || "<b>שגיאה בהורדת כתוביות:</b><br>לא נמצאו כתוביות בשפה המבוקשת או שהייתה חסימת רשת.<br><i>הוידאו עצמו הורד בהצלחה!</i>";
+                    } else if (lowerError.includes("video unavailable")) {
+                        explanation = isHebrew ? "<b>סרטון לא זמין:</b><br>הסרטון נמחק, הוסר או שאינו קיים." : "<b>Video Unavailable:</b><br>The video has been deleted or does not exist.";
+                    } else if (lowerError.includes("requested format is not available")) {
+                        explanation = isHebrew ? "<b>איכות לא זמינה:</b><br>האיכות שבחרת לא זמינה עבור סרטון זה. נסה לבחור איכות אחרת (למשל 720p במקום 1080p)." : "<b>Format Unavailable:</b><br>The selected quality is not available for this video. Try a different quality.";
+                    } else if (lowerError.includes("no space left on device")) {
+                        explanation = isHebrew ? "<b>אין מקום בדיסק:</b><br>ההורדה נכשלה כי אין מספיק מקום פנוי בכונן האחסון שלך." : "<b>Disk Full:</b><br>Not enough free space on your hard drive to save the file.";
+                    } else if (lowerError.includes("live event will begin")) {
+                        explanation = isHebrew ? "<b>שידור חי עתידי:</b><br>זהו שידור חי שטרם התחיל. לא ניתן להוריד אותו עדיין." : "<b>Upcoming Live Stream:</b><br>This live stream hasn't started yet.";
+                    } else if (lowerError.includes("blocked by netfree") || lowerError.includes("418")) {
+
+                        explanation = isHebrew ? "<b>החיבור נחסם על ידי נטפרי (שגיאה 418):</b><br>שרתי הסינון חסמו את הגישה ליוטיוב. לחץ על הכפתור למטה כדי להפעיל מצב תאימות ." : "<b>Blocked by NetFree (Error 418):</b><br>The connection was blocked by the filter. Try enabling NetFree Compatibility Mode below.";
+                        if (modalNetfreeBtn) modalNetfreeBtn.style.display = 'inline-block';
+                    }
+
+                    errorExplanation.innerHTML = explanation;
+                    const lines = rawErrorText.split('\n').filter(line => line.trim() !== '');
+                    const lastLines = lines.slice(Math.max(lines.length - 20, 0)).join('\n');
+                    errorRawLog.textContent = lastLines || "N/A";
+
+                    errorDetailsModal.classList.add('visible');
+                }
+
+                closeErrorModalBtn.addEventListener('click', () => {
+                    errorDetailsModal.classList.remove('visible');
                 });
+
+                errorDetailsModal.addEventListener('click', (e) => {
+                    if (e.target === errorDetailsModal) errorDetailsModal.classList.remove('visible');
+                });
+
+                modalOpenLogBtn.addEventListener('click', () => {
+                    if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: 'open_log' }));
+                });
+                if (modalNetfreeBtn) {
+                    modalNetfreeBtn.addEventListener('click', () => {
+
+                        errorDetailsModal.classList.remove('visible');
+                        const sidebar = document.getElementById('settings-sidebar');
+                        if (!sidebar.classList.contains('open')) {
+                            toggleSidebar();
+                        }
+                        const netfreeRow = document.querySelector('#netfree-toggle').closest('.setting-row');
+                        if (netfreeRow) {
+
+                            netfreeRow.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            netfreeRow.style.transition = 'border-color 0.3s, background-color 0.3s';
+                            netfreeRow.style.borderColor = 'var(--color-red)';
+                            netfreeRow.style.backgroundColor = 'rgba(216, 90, 83, 0.1)';
+                            setTimeout(() => {
+                                netfreeRow.style.borderColor = '#444';
+                                netfreeRow.style.backgroundColor = '';
+                            }, 2500);
+                        }
+                    });
+                }
+
+                function retryAdvancedDownload(id) {
+                    if (!ws || ws.readyState !== WebSocket.OPEN) return;
+                    const entry = activeAdvancedDownloads[id];
+                    if (!entry || !entry.request) return;
+                    entry.request.isNetfreeUser = document.getElementById('netfree-toggle').checked;
+                    const freshCookies = sessionStorage.getItem('yt_cookies');
+                    if (freshCookies) entry.request.cookies = freshCookies;
+
+                    ws.send(JSON.stringify(entry.request));
+                    const row = document.getElementById(`dl-row-${id}`);
+                    if (row) {
+                        const statusEl = document.getElementById(`dl-status-text-${id}`);
+                        const progressBar = document.getElementById(`dl-progress-${id}`);
+                        const retryBtn = row.querySelector('.dl-retry-btn');
+                        const pauseBtn = row.querySelector('.dl-pause-btn');
+                        if (retryBtn) retryBtn.style.display = 'none';
+                        const stopBtn = row.querySelector('.dl-stop-btn');
+                        if (stopBtn) stopBtn.style.display = 'flex';
+                        const editBtn = row.querySelector('.dl-edit-btn');
+                        if (editBtn) editBtn.style.display = 'none';
+                        
+                        if (pauseBtn) {
+                            pauseBtn.style.display = 'flex';
+                            pauseBtn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+                            pauseBtn.title = translations.pause_btn || "השהה";
+                            pauseBtn.setAttribute('data-paused', 'false');
+                        }
+                        if (statusEl) { statusEl.textContent = translations.reconnecting || "מחדש חיבור..."; statusEl.style.color = "#aaa"; }
+                        if (progressBar) {
+                            progressBar.classList.remove('processing');
+                            progressBar.style.backgroundImage = 'none';
+                            progressBar.style.backgroundColor = "var(--color-blue)";
+                            progressBar.style.width = "0%";
+                        }
+                        const pct = document.getElementById(`dl-percent-${id}`); if (pct) pct.textContent = "0%";
+                        const spd = document.getElementById(`dl-speed-${id}`); if (spd) spd.textContent = "--";
+                    }
+                }
+
+                if (modalCookiesBtn) {
+                    modalCookiesBtn.addEventListener('click', () => {
+                        const id = currentErrorDownloadId;
+                        if (!id || !activeAdvancedDownloads[id]) return;
+
+                        const isHe = (localStorage.getItem('lang') || 'he') === 'he';
+                        modalCookiesBtn.disabled = true;
+                        const originalLabel = modalCookiesBtn.textContent;
+                        modalCookiesBtn.textContent = isHe ? "מייבא עוגיות..." : "Importing cookies...";
+
+                        let finished = false;
+                        const finish = (ok) => {
+                            if (finished) return;
+                            finished = true;
+                            window.removeEventListener('message', onCookieMsg);
+                            modalCookiesBtn.disabled = false;
+                            modalCookiesBtn.textContent = originalLabel;
+                            if (ok) {
+                                errorDetailsModal.classList.remove('visible');
+                                retryAdvancedDownload(id);
+                            } else {
+                                alert(isHe
+                                    ? "לא נמצאו עוגיות. ודא שאתה מחובר ליוטיוב בדפדפן ושהתוסף מותקן ופעיל."
+                                    : "No cookies found. Make sure you're logged in to YouTube in the browser and the extension is installed.");
+                            }
+                        };
+                        const onCookieMsg = (event) => {
+                            if (!event.data) return;
+                            if (event.data.action === 'inject_cookies') {
+                                sessionStorage.setItem('yt_cookies', event.data.cookies);
+                                finish(true);
+                            } else if (event.data.action === 'cookies_unavailable') {
+                                finish(false);
+                            }
+                        };
+                        window.addEventListener('message', onCookieMsg);
+                        window.postMessage({ action: 'request_cookies' }, '*');
+                        setTimeout(() => finish(false), 5000);
+                    });
+                }
                 let lastDownloadWasQueue = false;
                 multiVideoDropdown.innerHTML = videoDropdown.innerHTML;
                 document.getElementById('multi-mp3-quality-dropdown').innerHTML = document.getElementById('mp3-quality-dropdown').innerHTML;
@@ -3237,6 +4270,7 @@
                 let hasAttemptedLaunch = false;
 
                 function showStatus(statusKey) {
+                    hideSubsSection();
                     mainContent.style.display = 'none';
                     statusSection.style.display = 'block';
                     topBackBtn.style.display = 'none';
@@ -3321,20 +4355,110 @@
                                     const row = document.getElementById(`dl-row-${downloadId}`);
                                     if (!row) return;
 
+                                    if (type === 'progress' || type === 'merging' || type === 'processing' || type === 'success') {
+                                        const overlay = document.getElementById(`dl-overlay-${downloadId}`);
+                                        if (overlay) {
+                                            overlay.style.opacity = '0';
+                                            setTimeout(() => overlay.remove(), 400);
+                                        }
+                                    }
                                     const statusText = document.getElementById(`dl-status-text-${downloadId}`);
                                     const progressBar = document.getElementById(`dl-progress-${downloadId}`);
                                     const percentText = document.getElementById(`dl-percent-${downloadId}`);
                                     const speedText = document.getElementById(`dl-speed-${downloadId}`);
 
+                                    const addRetryAndEditButtons = () => {
+                                        const pBtn = row.querySelector('.dl-pause-btn');
+                                        const sBtn = row.querySelector('.dl-stop-btn');
+                                        if (pBtn) pBtn.style.display = 'none';
+                                        if (sBtn) sBtn.style.display = 'none';
+
+                                        let editBtn = row.querySelector('.dl-edit-btn');
+                                        if (!editBtn) {
+                                            editBtn = document.createElement('button');
+                                            editBtn.className = 'dl-cancel-btn dl-action-btn dl-edit-btn';
+                                            row.querySelector('.dl-actions').insertBefore(editBtn, row.querySelector('.dl-delete-btn'));
+                                            editBtn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>';
+                                            editBtn.title = translations.edit_task || "ערוך משימה";
+                                            editBtn.onclick = () => {
+                                                const urlInput = document.getElementById('youtube-url');
+                                                if (urlInput && activeAdvancedDownloads[downloadId]) {
+                                                    window.editingDownloadId = downloadId; 
+                                                    
+                                                    hiddenDirectUrl = activeAdvancedDownloads[downloadId].request.directUrl || null;
+                                                    hiddenCustomTitle = activeAdvancedDownloads[downloadId].title || null;
+                                                    hiddenCustomThumbnail = activeAdvancedDownloads[downloadId].thumbnail || null;
+
+                                                    document.getElementById('multi-link-section').style.display = 'none';
+                                                    document.getElementById('playlist-selection-view').style.display = 'none';
+                                                    document.getElementById('main-content').style.display = 'block';
+                                                    document.getElementById('single-link-section').style.display = 'block';
+                                                    document.getElementById('top-back-btn').style.display = 'none';
+                                                    urlInput.value = activeAdvancedDownloads[downloadId].url;
+                                                    urlInput.focus();
+                                                    urlInput.style.transition = "background-color 0.2s";
+                                                    urlInput.style.backgroundColor = "var(--color-blue)";
+                                                    setTimeout(() => { urlInput.style.backgroundColor = ""; }, 400);
+                                                    urlInput.dispatchEvent(new Event('input', { bubbles: true }));
+                                                }
+                                            };
+                                        }
+                                        editBtn.style.display = 'flex';
+
+                                        let retryBtn = row.querySelector('.dl-retry-btn');
+                                        if (!retryBtn) {
+                                            retryBtn = document.createElement('button');
+                                            retryBtn.className = 'dl-cancel-btn dl-action-btn dl-retry-btn';
+                                            row.querySelector('.dl-actions').insertBefore(retryBtn, editBtn);
+                                            retryBtn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>';
+                                            retryBtn.title = translations.try_again || "נסה שוב";
+                                            retryBtn.onclick = () => {
+                                                if (ws && ws.readyState === WebSocket.OPEN) {
+                                                    const isNetfreeChecked = document.getElementById('netfree-toggle').checked;
+                                                    activeAdvancedDownloads[downloadId].request.isNetfreeUser = isNetfreeChecked;
+                                                    ws.send(JSON.stringify(activeAdvancedDownloads[downloadId].request));
+                                                    retryBtn.style.display = 'none';
+                                                    editBtn.style.display = 'none';
+                                                    
+                                                    if (pBtn) pBtn.style.display = 'none';
+                                                    if (sBtn) sBtn.style.display = 'none';
+                                                    
+                                                    if (pBtn) {
+                                                        pBtn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+                                                        pBtn.title = translations.pause_btn || "השהה";
+                                                        pBtn.setAttribute('data-paused', 'false');
+                                                    }
+                                                    statusText.textContent = translations.reconnecting || "מחדש חיבור...";
+                                                    statusText.style.color = "#aaa";
+                                                    progressBar.style.backgroundColor = "var(--color-blue)";
+                                                    progressBar.style.width = "0%";
+                                                    document.getElementById(`dl-percent-${downloadId}`).textContent = "0%";
+                                                    document.getElementById(`dl-speed-${downloadId}`).textContent = "--";
+                                                }
+                                            };
+                                        }
+                                        retryBtn.style.display = 'flex';
+                                    };
+
                                     switch (type) {
                                         case 'metadata':
-                                            document.getElementById(`dl-thumb-${downloadId}`).src = data.thumbnail || 'icon.png';
-                                            const titleEl = document.getElementById(`dl-title-${downloadId}`);
-                                            titleEl.textContent = data.title;
-                                            titleEl.title = data.title;
-                                            statusText.textContent = translations.downloading || "מוריד...";
-                                            activeAdvancedDownloads[downloadId].title = data.title;
-                                            activeAdvancedDownloads[downloadId].thumbnail = data.thumbnail;
+                                            const entry = activeAdvancedDownloads[downloadId];
+                                            const isYouTube = entry && (entry.url.includes('youtube.com') || entry.url.includes('youtu.be'));
+                                            const hasCustomTitle = entry && entry.title && entry.title !== (translations.loading_data || "טוען נתונים...");
+
+                                            if (isYouTube || !hasCustomTitle) {
+                                                document.getElementById(`dl-thumb-${downloadId}`).src = data.thumbnail || 'placeholder.jpg';
+                                                const titleEl = document.getElementById(`dl-title-${downloadId}`);
+                                                if (titleEl) {
+                                                    titleEl.textContent = data.title;
+                                                    titleEl.title = data.title;
+                                                }
+                                                activeAdvancedDownloads[downloadId].title = data.title;
+                                                activeAdvancedDownloads[downloadId].thumbnail = data.thumbnail;
+                                            } else {
+                                                document.getElementById(`dl-thumb-${downloadId}`).src = entry.thumbnail || 'placeholder.jpg';
+                                            }
+
                                             const overlay = document.getElementById(`dl-overlay-${downloadId}`);
                                             if (overlay) {
                                                 overlay.style.opacity = '0';
@@ -3342,6 +4466,16 @@
                                             }
                                             break;
                                         case 'progress':
+                                            const eBtnCheck = row.querySelector('.dl-edit-btn');
+                                            if (eBtnCheck && eBtnCheck.style.display !== 'none') {
+                                                break;
+                                            }
+
+                                            const pBtn = row.querySelector('.dl-pause-btn');
+                                            const sBtn = row.querySelector('.dl-stop-btn');
+                                            if (pBtn && pBtn.style.display === 'none') pBtn.style.display = 'flex';
+                                            if (sBtn && sBtn.style.display === 'none') sBtn.style.display = 'flex';
+                                            
                                             statusText.textContent = translations.downloading || "מוריד...";
                                             progressBar.classList.remove('processing');
                                             progressBar.style.backgroundImage = 'none';
@@ -3350,7 +4484,20 @@
                                             percentText.textContent = parseFloat(percent).toFixed(1) + '%';
                                             speedText.textContent = speed || '';
                                             break;
-                                        case 'merging':
+                                        case 'subs_status':
+                                            const subBadge = document.getElementById(`dl-subs-badge-${downloadId}`);
+                                            if (subBadge) {
+                                                if (data.error === "subs_error") {
+                                                    subBadge.style.color = '#e67e22'; 
+                                                    subBadge.innerHTML = `⚠️ ${translations.subs_badge_error || 'נכשל'}`;
+                                                    subBadge.style.cursor = 'pointer';
+subBadge.title = translations.error_details_title || "Error Details";                                                    subBadge.onclick = () => {
+                                                        currentErrorDownloadId = downloadId;
+                                                        showErrorModal("SUBS_ERROR: " + (translations.subs_error_details || "Subtitle download failed."));
+                                                    };
+                                                }
+                                            }
+                                            break; case 'merging':
                                             statusText.textContent = translations.merging || "מאחד וידאו ואודיו...";
 
                                             progressBar.style.width = '100%';
@@ -3362,21 +4509,28 @@
                                             progressBar.style.width = '100%';
                                             progressBar.classList.add('processing');
                                             break;
-                                        case 'success':
+case 'success':
                                             const folderText = (document.documentElement.lang === 'he') ? "הושלם! נשמר ב:" : "Done! Saved to:";
                                             const openTitle = (document.documentElement.lang === 'he') ? "פתח תיקייה" : "Open Folder";
-                                            const displayPath = path || localStorage.getItem('destinationPath') || "Downloads";
+                                            const fullPath = path || localStorage.getItem('destinationPath') || "Downloads";
+                                            
+                                            let folderName = fullPath;
+                                            if (fullPath.match(/\.[a-zA-Z0-9]{2,4}$/)) {
+                                                folderName = fullPath.substring(0, Math.max(fullPath.lastIndexOf('\\'), fullPath.lastIndexOf('/')));
+                                            }
+                                            folderName = folderName.substring(Math.max(folderName.lastIndexOf('\\'), folderName.lastIndexOf('/')) + 1);
 
-                                            const savedTitle = activeAdvancedDownloads[downloadId].title || "סרטון ללא שם";
-                                            const savedThumb = activeAdvancedDownloads[downloadId].thumbnail || "icon.png";
-                                            saveToHistoryDB(savedTitle, savedThumb, displayPath); statusText.innerHTML = `
+                                            const savedTitle = activeAdvancedDownloads[downloadId].title || translations.untitled_video || "סרטון ללא שם";
+                                            const savedThumb = activeAdvancedDownloads[downloadId].thumbnail || "placeholder.jpg";
+                                            saveToHistoryDB(savedTitle, savedThumb, fullPath); 
+                                            
+                                            statusText.innerHTML = `
                                             <span style="color: #2ecc71;">${folderText}</span>
-                                            <span dir="ltr" style="font-size:0.9em; color:#ccc; margin:0 4px;">${displayPath}</span>
-                                            <button class="open-folder-btn" data-path="${displayPath}" title="${openTitle}" style="background:transparent; border:none; cursor:pointer; vertical-align:middle; transition: transform 0.2s;">
+                                            <span dir="ltr" style="font-size:0.9em; color:#ccc; margin:0 4px;" title="${fullPath}">${folderName}</span>
+                                            <button class="open-folder-btn" data-path="${fullPath}" title="${openTitle}" style="background:transparent; border:none; cursor:pointer; vertical-align:middle; transition: transform 0.2s;">
                                                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="var(--color-blue)" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
                                             </button>
-                                        `;
-                                            const folderBtn = statusText.querySelector('.open-folder-btn');
+                                        `;                                            const folderBtn = statusText.querySelector('.open-folder-btn');
                                             folderBtn.onmouseover = () => folderBtn.style.transform = 'scale(1.15)';
                                             folderBtn.onmouseout = () => folderBtn.style.transform = 'scale(1)';
                                             folderBtn.addEventListener('click', function (e) {
@@ -3412,13 +4566,17 @@
                                             progressBar.style.width = '100%';
                                             progressBar.style.backgroundColor = '#2ecc71';
 
-                                            const actionBtn = row.querySelector('.dl-cancel-btn');
+                                            const actionBtn = row.querySelector('.dl-pause-btn') || row.querySelector('.dl-cancel-btn');
                                             actionBtn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#2ecc71" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>';
-                                            actionBtn.title = "הושלם";
+                                            actionBtn.title = translations.completed || "הושלם";
                                             actionBtn.style.cursor = "default";
                                             actionBtn.disabled = true;
+                                            const stopBtnToHide = row.querySelector('.dl-stop-btn');
+                                            if (stopBtnToHide) stopBtnToHide.style.display = 'none';
                                             break;
                                         case 'error':
+
+                                            activeAdvancedDownloads[downloadId].lastError = data.error || "Unknown Error";
 
                                             const errOverlay = document.getElementById(`dl-overlay-${downloadId}`);
                                             if (errOverlay) {
@@ -3467,66 +4625,144 @@
                                             detailsBtn.onmouseout = () => detailsBtn.style.color = '#aaa';
 
                                             detailsBtn.addEventListener('click', () => {
-                                                if (ws && ws.readyState === WebSocket.OPEN) {
-                                                    ws.send(JSON.stringify({ type: 'open_log' }));
-                                                }
+
+                                                currentErrorDownloadId = downloadId;
+                                                showErrorModal(activeAdvancedDownloads[downloadId].lastError);
                                             });
 
                                             progressBar.classList.remove('processing');
                                             progressBar.style.backgroundImage = 'none';
                                             progressBar.style.backgroundColor = 'var(--color-red)';
-                                            const pauseBtn = row.querySelector('.dl-pause-btn');
-                                            if (pauseBtn) pauseBtn.style.display = 'none';
-                                            let retryBtn = row.querySelector('.dl-retry-btn');
-                                            if (!retryBtn) {
-                                                retryBtn = document.createElement('button');
-                                                retryBtn.className = 'dl-cancel-btn dl-action-btn dl-retry-btn';
-
-                                                row.querySelector('.dl-actions').insertBefore(retryBtn, row.querySelector('.dl-delete-btn'));
-                                            }
-
-                                            retryBtn.style.display = 'flex';
-
-                                            retryBtn.innerHTML = `
-                                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--color-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <polyline points="23 4 23 10 17 10"></polyline>
-                                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
-                                            </svg>
-                                        `;
-                                            retryBtn.title = (document.documentElement.lang === 'he') ? "נסה שוב" : "Try Again";
-
-                                            retryBtn.onclick = () => {
-                                                if (ws && ws.readyState === WebSocket.OPEN) {
-
-                                                    const isNetfreeChecked = document.getElementById('netfree-toggle').checked;
-                                                    activeAdvancedDownloads[downloadId].request.isNetfreeUser = isNetfreeChecked;
-                                                    ws.send(JSON.stringify(activeAdvancedDownloads[downloadId].request));
-                                                    retryBtn.style.display = 'none';
-                                                    if (pauseBtn) {
-                                                        pauseBtn.style.display = 'flex';
-                                                        pauseBtn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
-                                                        pauseBtn.title = "השהה";
-                                                    }
-
-                                                    statusText.textContent = translations.reconnecting || "מחדש חיבור...";
-                                                    statusText.style.color = "#aaa";
-                                                    progressBar.style.backgroundColor = "var(--color-blue)";
-                                                    progressBar.style.width = "0%";
-                                                    document.getElementById(`dl-percent-${downloadId}`).textContent = "0%";
-                                                    document.getElementById(`dl-speed-${downloadId}`).textContent = "--";
-                                                }
-                                            }; break;
+                                            addRetryAndEditButtons();
+                                            break;
                                         case 'cancelled':
                                             statusText.textContent = translations.cancelled_status || "בוטל."; statusText.style.color = '#aaa';
                                             progressBar.classList.remove('processing');
                                             progressBar.style.backgroundImage = 'none';
                                             progressBar.style.backgroundColor = '#555';
+                                            addRetryAndEditButtons();
                                             break;
                                     }
                                 }
                                 return;
                             }
                             switch (type) {
+
+                                case 'restore_state':
+                                    const { activeDownloads, isSingleDownloadActive } = data;
+
+                                    if (activeDownloads && activeDownloads.length > 0) {
+                                        toggleAdvancedMode(true);
+
+                                        activeDownloads.forEach(dl => {
+                                            if (!activeAdvancedDownloads[dl.id]) {
+
+                                                const requestObj = {
+                                                    type: dl.isVideo ? 'download_video_advanced' : 'download_advanced',
+                                                    downloadId: dl.id,
+                                                    url: dl.url,
+                                                    formatId: dl.formatId,
+                                                    destinationPath: dl.destinationPath,
+                                                    isNetfreeUser: dl.isNetfree,
+                                                    playlistTitle: dl.playlistTitle,
+                                                    qualityText: dl.qualityText
+                                                };
+
+                                                createAdvancedDownloadRow(dl.id, dl.url, dl.isVideo, dl.qualityText || (dl.isVideo ? "MP4" : "MP3"), requestObj);
+
+                                                if (dl.title) {
+                                                    const titleEl = document.getElementById(`dl-title-${dl.id}`);
+                                                    if (titleEl) {
+                                                        titleEl.textContent = dl.title;
+                                                        titleEl.title = dl.title;
+                                                        activeAdvancedDownloads[dl.id].title = dl.title;
+                                                    }
+                                                }
+
+                                                if (dl.thumbnail) {
+                                                    const thumbEl = document.getElementById(`dl-thumb-${dl.id}`);
+                                                    if (thumbEl) {
+                                                        thumbEl.src = dl.thumbnail;
+                                                        activeAdvancedDownloads[dl.id].thumbnail = dl.thumbnail;
+                                                    }
+                                                }
+                                                if (dl.currentState && dl.currentState !== 'requesting') {
+                                                    const overlay = document.getElementById(`dl-overlay-${dl.id}`);
+                                                    if (overlay) overlay.remove();
+                                                }
+                                                if (!dl.isPaused) {
+                                                    const statusEl = document.getElementById(`dl-status-text-${dl.id}`);
+                                                    const progressBar = document.getElementById(`dl-progress-${dl.id}`);
+
+                                                    if (statusEl) {
+                                                        if (dl.currentState === 'downloading' || dl.currentState === 'merging' || dl.currentState === 'processing') {
+                                                            const pBtnRes = document.getElementById(`dl-row-${dl.id}`).querySelector('.dl-pause-btn');
+                                                            const sBtnRes = document.getElementById(`dl-row-${dl.id}`).querySelector('.dl-stop-btn');
+                                                            if (pBtnRes) pBtnRes.style.display = 'flex';
+                                                            if (sBtnRes) sBtnRes.style.display = 'flex';
+                                                        }
+                                                        if (dl.currentState === 'downloading') {
+                                                            statusEl.textContent = translations.downloading || "מוריד...";
+                                                            if (progressBar && dl.lastPercent) {
+                                                                progressBar.style.width = dl.lastPercent + '%';
+                                                            }
+                                                            const percentText = document.getElementById(`dl-percent-${dl.id}`);
+                                                            if (percentText && dl.lastPercent) percentText.textContent = dl.lastPercent + '%';
+
+                                                            const speedText = document.getElementById(`dl-speed-${dl.id}`);
+                                                            if (speedText && dl.lastSpeed) speedText.textContent = dl.lastSpeed;
+
+                                                        } else if (dl.currentState === 'merging') {
+                                                            statusEl.textContent = translations.merging || "מאחד וידאו ואודיו...";
+                                                            if (progressBar) { progressBar.style.width = '100%'; progressBar.classList.add('processing'); }
+                                                        } else if (dl.currentState === 'processing') {
+                                                            statusEl.textContent = translations.processing || "מעבד קובץ...";
+                                                            if (progressBar) { progressBar.style.width = '100%'; progressBar.classList.add('processing'); }
+                                                        }
+                                                    }
+                                                } else {
+                                                    const pauseBtn = document.getElementById(`dl-row-${dl.id}`).querySelector('.dl-pause-btn');
+                                                    const stopBtn = document.getElementById(`dl-row-${dl.id}`).querySelector('.dl-stop-btn');
+                                                    if (pauseBtn) {
+                                                        pauseBtn.style.display = 'flex';
+                                                        pauseBtn.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`;
+                                                        pauseBtn.title = translations.resume || "המשך";
+                                                        pauseBtn.setAttribute('data-paused', 'true');
+                                                    }
+                                                    if (stopBtn) stopBtn.style.display = 'flex';
+                                                    const statusEl = document.getElementById(`dl-status-text-${dl.id}`);
+                                                    if (statusEl) {
+                                                        statusEl.textContent = translations.paused || "מושהה";
+                                                        statusEl.style.color = "#f1c40f";
+                                                    }
+                                                }
+                                            }
+                                        });
+                                    }
+
+                                    if (isSingleDownloadActive) {
+                                        showStatus('downloading');
+                                    }
+                                    break;
+
+                                case 'subtitles_list':
+                                    if (typeof renderSubtitlesList === 'function') renderSubtitlesList(data);
+                                    break;
+                                case 'subs_status':
+                                    const subBadge = document.getElementById(`dl-subs-badge-${downloadId}`);
+                                    if (subBadge) {
+                                        if (data.error === "subs_error") {
+                                            subBadge.style.color = '#e67e22'; 
+                                            subBadge.innerHTML = `! ${translations.subs_badge_error || 'נכשל'}`;
+                                            subBadge.style.cursor = 'pointer';
+                                            subBadge.onclick = () => {
+                                                currentErrorDownloadId = downloadId;
+                                                showErrorModal("SUBS_ERROR: " + (translations.subs_error_details || "Subtitle download failed."));
+                                            };
+                                        }
+                                    }
+                                    break;
+
                                 case 'destination_selected':
                                     document.body.style.cursor = 'default';
                                     if (destFolderRow) destFolderRow.style.cursor = 'pointer';
@@ -3547,6 +4783,10 @@
                                         }
                                     }
                                     break; case 'playlist_details':
+                                    if (window.cancelPlaylistResolve) {
+                                        window.cancelPlaylistResolve = false;
+                                        break;
+                                    }
                                     Object.values(statusMap).forEach(div => div.style.display = 'none');
                                     if (data.data && data.data.items && data.data.items.length > 0) {
                                         currentPlaylistTitle = data.data.title || "Unknown Playlist";
@@ -3575,11 +4815,16 @@
                                     playlistTextEl.textContent = translations.playlist_progress.replace('{current}', current).replace('{total}', total);
                                     break;
                                 case 'metadata':
+                                    const isSingleYt = urlInput.value.includes('youtube.com') || urlInput.value.includes('youtu.be');
+                                    const finalTitle = (isSingleYt || !hiddenCustomTitle) ? data.title : hiddenCustomTitle;
+                                    const finalThumb = (isSingleYt || !hiddenCustomThumbnail) ? data.thumbnail : hiddenCustomThumbnail;
+
                                     mediaInfoContainer.style.display = 'flex';
-                                    mediaThumb.src = data.thumbnail;
-                                    mediaTitle.textContent = data.title;
-                                    currentVideoTitle = data.title;
-                                    const isHebrewTitle = /[\u0590-\u05FF]/.test(data.title);
+                                    mediaThumb.src = finalThumb || 'placeholder.jpg';
+                                    mediaTitle.textContent = finalTitle;
+                                    currentVideoTitle = finalTitle;
+
+                                    const isHebrewTitle = /[\u0590-\u05FF]/.test(finalTitle);
                                     if (isHebrewTitle) {
                                         mediaInfoContainer.style.direction = 'rtl';
                                         mediaTitle.style.textAlign = 'right';
@@ -3592,11 +4837,13 @@
                                 case 'processing': showStatus('processing'); break;
                                 case 'update_check': showStatus('update_check'); break;
                                 case 'updating': showStatus('updating'); break;
-                                case 'success':
+case 'success':
                                     showStatus('success');
                                     const successTextEl = document.getElementById('success-text');
-                                    const finalPath = path || localStorage.getItem('destinationPath') || "Downloads";
-                                    saveToHistoryDB(currentVideoTitle || "סרטון יחיד", mediaThumb.src || "icon.png", finalPath);
+                                    const fullPath = path || localStorage.getItem('destinationPath') || "Downloads";
+                                    const displayPath = fullPath.match(/\.[a-zA-Z0-9]{2,4}$/) ? fullPath.substring(0, Math.max(fullPath.lastIndexOf('\\'), fullPath.lastIndexOf('/'))) : fullPath;
+                                    
+                                    saveToHistoryDB(currentVideoTitle || translations.single_video || "סרטון יחיד", mediaThumb.src || "placeholder.jpg", fullPath);
                                     const openFolderTitle = (document.documentElement.lang === 'he') ? "פתח תיקייה" : "Open Folder";
 
                                     let titleHtml = (currentVideoTitle && !lastDownloadWasQueue) ? `<strong>${currentVideoTitle}</strong><br>` : '';
@@ -3604,8 +4851,8 @@
                                     successTextEl.innerHTML = `
                                         ${titleHtml}
                                         <div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-top:10px; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:8px; border:1px solid #555;">
-                                            <span style="font-size:0.9em; color:#ddd; direction:ltr; word-break:break-all;">${finalPath}</span>
-                                            <button class="simple-open-folder-btn" data-path="${finalPath}" title="${openFolderTitle}" style="background:var(--color-blue); border:none; border-radius:6px; cursor:pointer; padding:6px; display:flex; align-items:center; justify-content:center; transition: background 0.2s, transform 0.2s;">
+                                            <span style="font-size:0.9em; color:#ddd; direction:ltr; word-break:break-all;">${displayPath}</span>
+                                            <button class="simple-open-folder-btn" data-path="${fullPath}" title="${openFolderTitle}" style="background:var(--color-blue); border:none; border-radius:6px; cursor:pointer; padding:6px; display:flex; align-items:center; justify-content:center; transition: background 0.2s, transform 0.2s;">
                                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
                                             </button>
                                         </div>
@@ -3638,7 +4885,7 @@
                                         }
                                     });
                                     break;
-                                case 'cancelled': showStatus('cancelled'); break;
+                                                                    case 'cancelled': showStatus('cancelled'); break;
                                 case 'netfree_error':
                                     showStatus('error');
                                     const errorDiv = document.getElementById('status-error');
@@ -3702,6 +4949,13 @@
                                     latestReleaseNotes = data.releaseNotes;
                                     updateText.textContent = `${translations.update_available} (${latestVersionAvailable})`;
                                     if (data.downloadUrl) document.getElementById('download-update-btn').href = data.downloadUrl;
+
+                                    const extModal = document.getElementById('ext-update-notification-modal');
+                                    if (extModal && extModal.classList.contains('visible')) {
+                                        extModal.classList.remove('visible');
+                                        pendingExtensionUpdate = true;
+                                    }
+
                                     updateNotification.classList.remove('hidden');
                                     updateNotification.classList.add('visible');
                                     break;
@@ -3723,70 +4977,103 @@
                     row.id = `dl-row-${id}`;
                     row.dataset.url = url;
                     activeAdvancedDownloads[id] = { url, type: isVideo ? 'video' : 'audio', request: originalRequest };
+                    activeAdvancedDownloads[id].title = originalRequest.customTitle || null;
+                    activeAdvancedDownloads[id].thumbnail = originalRequest.customThumbnail || null;
 
                     const iconAudio = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>`;
                     const iconVideo = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line x1="7" y1="2" x2="7" y2="22"></line><line x1="17" y1="2" x2="17" y2="22"></line><line x1="2" y1="12" x2="22" y2="12"></line><line x1="2" y1="7" x2="7" y2="7"></line><line x1="2" y1="17" x2="7" y2="17"></line><line x1="17" y1="17" x2="22" y2="17"></line><line x1="17" y1="7" x2="22" y2="7"></line></svg>`;
 
-                    const reqText = translations.requesting || "שולח בקשה לשרת...";
+                    const reqText = translations.loading_data || "טוען נתונים...";
+                    const initialThumb = originalRequest.customThumbnail || "placeholder.jpg";
+                    const initialTitle = originalRequest.customTitle || reqText;
 
                     row.innerHTML = `
-                        <div class="dl-loading-overlay" id="dl-overlay-${id}">
-                            <div class="loading-dots" style="margin-bottom: 2px; height: 20px;">
-                                <div></div><div></div><div></div>
-                            </div>
-                            <div class="dl-loading-text">${reqText}</div>
-                        </div>
-                        <div class="dl-row-top">
-                            <input type="checkbox" class="dl-checkbox" value="${id}">
-                            <img src="icon.png" class="dl-thumb" id="dl-thumb-${id}">
-                            <div class="dl-info">
-                            <div class="dl-title" id="dl-title-${id}" title="${url}" style="text-align: start;">${translations.loading_data || "טוען נתונים..."}</div>                                <div class="dl-meta">
-                                    <span class="dl-type-icon">${isVideo ? iconVideo : iconAudio}</span>
-                                    <span class="dl-quality-badge">${qualityText}</span>
-                                    <span id="dl-status-text-${id}" style="color: #aaa; margin-inline-start: 5px;">${translations.waiting || "ממתין..."}</span>                                </div>
-                            </div>
-                            <div class="dl-actions">
-                                <button class="dl-cancel-btn dl-action-btn dl-pause-btn" data-id="${id}" title="${translations.pause_btn || "השהה"}">
-                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-                                </button>
-                                <button class="dl-cancel-btn dl-action-btn dl-delete-btn" data-id="${id}" title="${translations.cancel_delete || "בטל/מחק"}">
-                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="dl-progress-area">
-                            <div class="progress-bar-container" style="margin: 0; height: 10px;">
-                                <div id="dl-progress-${id}" class="progress-bar" style="width: 0%; height: 10px;"></div>
-                            </div>
-                            <div class="dl-progress-text">
-                                <span id="dl-speed-${id}">--</span>
-                                <span id="dl-percent-${id}">0%</span>
-                            </div>
-                        </div>
-                    `;
+            <div class="dl-loading-overlay" id="dl-overlay-${id}">
+                <div class="loading-dots" style="margin-bottom: 2px; height: 20px;">
+                    <div></div><div></div><div></div>
+                </div>
+                <div class="dl-loading-text">${reqText}</div>
+            </div>
+            <div class="dl-row-top">
+                <input type="checkbox" class="dl-checkbox" value="${id}">
+                <img src="${initialThumb}" class="dl-thumb" id="dl-thumb-${id}">
+                <div class="dl-info">
+                    <div class="dl-title" id="dl-title-${id}" title="${initialTitle}" style="text-align: start;">${initialTitle}</div>
+<div class="dl-meta">
+                        <span class="dl-type-icon">${isVideo ? iconVideo : iconAudio}</span>
+                        <span class="dl-quality-badge">${qualityText}</span>
+                        
+                        ${originalRequest.downloadSubs ? `
+<span class="dl-type-icon dl-subs-icon" id="dl-subs-icon-${id}" style="margin-inline-start: 8px; color: #aaa;" title="${translations.subs_download_toggle || 'כתוביות'}">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="overflow: visible;">
+                                <path d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-5l-3 4-3-4H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"></path>
+                                <line x1="7" y1="9" x2="17" y2="9"></line>
+                                <line x1="7" y1="15" x2="17" y2="15"></line>
+                            </svg>
+                        </span>                        <span class="dl-quality-badge dl-subs-badge" id="dl-subs-badge-${id}" style="margin-inline-start: 4px; transition: color 0.3s;">${originalRequest.subsLang ? originalRequest.subsLang.toUpperCase() : 'HE'}</span>
+                        ` : ''}
+                        
+                        <span id="dl-status-text-${id}" style="color: #aaa; margin-inline-start: 5px;">${translations.waiting || "ממתין..."}</span>
+                    </div>
+</div>
+<div class="dl-actions">
+                    <button class="dl-cancel-btn dl-action-btn dl-pause-btn" data-id="${id}" title="${translations.pause_btn || "השהה"}" style="display: none;">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                    </button>
+                    <button class="dl-cancel-btn dl-action-btn dl-stop-btn" data-id="${id}" title="${translations.stop_btn || "עצור משימה"}" style="display: none;">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14"></rect></svg>
+                    </button>
+                    <button class="dl-cancel-btn dl-action-btn dl-delete-btn" data-id="${id}" title="${translations.cancel_delete || "בטל/מחק"}">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="dl-progress-area">
+                <div class="progress-bar-container" style="margin: 0; height: 10px;">
+                    <div id="dl-progress-${id}" class="progress-bar" style="width: 0%; height: 10px;"></div>
+                </div>
+                <div class="dl-progress-text">
+                    <span id="dl-speed-${id}">--</span>
+                    <span id="dl-percent-${id}">0%</span>
+                </div>
+            </div>
+        `;
                     downloadsList.appendChild(row);
                     updateToolbarVisibility();
 
-                    const pauseBtn = row.querySelector('.dl-pause-btn');
-                    let isPaused = false;
+                    const stopBtn = row.querySelector('.dl-stop-btn');
+                    if (stopBtn) {
+                        stopBtn.addEventListener('click', () => {
+                            if (ws && ws.readyState === WebSocket.OPEN) {
+                                ws.send(JSON.stringify({ type: 'cancel_download_advanced', downloadId: id }));
+                            }
+                            stopBtn.style.display = 'none';
+                        });
+                    }
 
-                    pauseBtn.addEventListener('click', () => {
+                    const pauseBtn = row.querySelector('.dl-pause-btn');
+
+                    pauseBtn.addEventListener('click', function () {
+
+                        const isCurrentlyPaused = this.getAttribute('data-paused') === 'true';
+
                         if (ws && ws.readyState === WebSocket.OPEN) {
-                            if (!isPaused) {
+                            if (!isCurrentlyPaused) {
+
                                 ws.send(JSON.stringify({ type: 'pause_download_advanced', downloadId: id }));
-                                pauseBtn.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`;
-                                pauseBtn.title = translations.resume || "המשך";
+                                this.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`;
+                                this.title = translations.resume || "המשך";
                                 document.getElementById(`dl-status-text-${id}`).textContent = translations.paused || "מושהה";
-                                ;
                                 document.getElementById(`dl-status-text-${id}`).style.color = "#f1c40f";
-                                isPaused = true;
+                                this.setAttribute('data-paused', 'true');
                             } else {
+
                                 ws.send(JSON.stringify(activeAdvancedDownloads[id].request));
-                                pauseBtn.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>`;
-                                pauseBtn.title = translations.pause_btn || "השהה";
+                                this.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>`;
+                                this.title = translations.pause_btn || "השהה";
                                 document.getElementById(`dl-status-text-${id}`).textContent = translations.reconnecting || "מחדש חיבור...";
                                 document.getElementById(`dl-status-text-${id}`).style.color = "#aaa";
-                                isPaused = false;
+                                this.setAttribute('data-paused', 'false');
                             }
                         }
                     });
@@ -3799,7 +5086,8 @@
                         delete activeAdvancedDownloads[id];
                         updateToolbarVisibility();
                     });
-                }
+
+                } 
                 document.getElementById('select-all-downloads').addEventListener('change', (e) => {
                     document.querySelectorAll('.dl-checkbox').forEach(cb => cb.checked = e.target.checked);
                 });
@@ -3818,21 +5106,24 @@
                 document.getElementById('bulk-pause-btn').addEventListener('click', () => {
                     document.querySelectorAll('.dl-checkbox:checked').forEach(cb => {
                         const pauseBtn = cb.closest('.dl-row').querySelector('.dl-pause-btn');
-                        if (pauseBtn && pauseBtn.title === "השהה") pauseBtn.click();
+                        if (pauseBtn && pauseBtn.title === (translations.pause_btn || "השהה")) pauseBtn.click();
                     });
                 });
 
                 document.getElementById('bulk-resume-btn').addEventListener('click', () => {
                     document.querySelectorAll('.dl-checkbox:checked').forEach(cb => {
                         const pauseBtn = cb.closest('.dl-row').querySelector('.dl-pause-btn');
-                        if (pauseBtn && pauseBtn.title === "המשך") pauseBtn.click();
+                        if (pauseBtn && pauseBtn.title === (translations.resume || "המשך")) pauseBtn.click();
                     });
                 });
 
                 function resetUI() {
+                    window.editingDownloadId = null;
                     showMainContent();
                     setAllButtonsDisabled(false);
                     urlInput.value = '';
+                    hideSubsSection(); 
+
                     multiLinkArea.value = '';
                     playlistSelectionView.style.display = 'none';
 
@@ -3976,6 +5267,16 @@
                         baseObject.isNetfreeUser = true;
                     }
 
+                    const subsSwitchEl = document.getElementById('enable-subs-switch');
+                    const isVideoType = baseObject.type && baseObject.type.includes('video');
+                    if (isVideoType && subsSwitchEl && subsSwitchEl.checked) {
+                        baseObject.downloadSubs = true;
+                        const sel = document.getElementById('subs-lang-select');
+                        baseObject.subsLang = sel ? sel.value : 'he';
+                        const subsTypeEl = document.querySelector('input[name="subs-type"]:checked');
+                        baseObject.subsType = subsTypeEl ? subsTypeEl.value : 'embed';
+                    }
+
                     return baseObject;
                 }
                 const mp3Dropdown = document.getElementById('mp3-quality-dropdown');
@@ -3988,14 +5289,34 @@
 
                 const multiMp3Dropdown = document.getElementById('multi-mp3-quality-dropdown');
 
-                downloadBtn.addEventListener('click', () => {
-                    videoDropdown.style.display = 'none';
-                    mp3Dropdown.style.display = mp3Dropdown.style.display === 'block' ? 'none' : 'block';
+                downloadBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const url = urlInput.value.trim();
+                    const isGeneric = hiddenDirectUrl !== null || (!url.includes('youtube.com') && !url.includes('youtu.be'));
+
+                    if (isGeneric) {
+                        videoDropdown.style.display = 'none';
+                        mp3Dropdown.style.display = 'none';
+                        startSingleDownload('generic_audio', false, 'MP3');
+                    } else {
+                        videoDropdown.style.display = 'none';
+                        mp3Dropdown.style.display = mp3Dropdown.style.display === 'block' ? 'none' : 'block';
+                    }
                 });
 
-                videoBtn.addEventListener('click', () => {
-                    mp3Dropdown.style.display = 'none';
-                    videoDropdown.style.display = videoDropdown.style.display === 'block' ? 'none' : 'block';
+                videoBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const url = urlInput.value.trim();
+                    const isGeneric = hiddenDirectUrl !== null || (!url.includes('youtube.com') && !url.includes('youtu.be'));
+
+                    if (isGeneric) {
+                        mp3Dropdown.style.display = 'none';
+                        videoDropdown.style.display = 'none';
+                        startSingleDownload('generic_video', true, 'MP4');
+                    } else {
+                        mp3Dropdown.style.display = 'none';
+                        videoDropdown.style.display = videoDropdown.style.display === 'block' ? 'none' : 'block';
+                    }
                 });
 
                 multiDownloadBtn.addEventListener('click', () => {
@@ -4044,26 +5365,50 @@
                         isPlaylist = false;
                     }
 
+                    const baseRequest = {
+                        type: isVideo ? (isAdvancedMode ? 'download_video_advanced' : 'download_video') : (isAdvancedMode ? 'download_advanced' : 'download'),
+                        url: url,
+                        directUrl: hiddenDirectUrl,    
+                        customTitle: hiddenCustomTitle,
+                        customThumbnail: hiddenCustomThumbnail,
+                        formatId: formatId,
+                        playlist: isPlaylist,
+                        qualityText: formatQualityText(qualityText, isVideo)
+                    };
+
                     if (isAdvancedMode) {
+                        if (window.editingDownloadId) {
+                            const oldDl = activeAdvancedDownloads[window.editingDownloadId];
+                            if (oldDl && oldDl.url === url) {
+                                const oldRow = document.getElementById(`dl-row-${window.editingDownloadId}`);
+                                if (oldRow) {
+                                    oldRow.remove();
+                                }
+                                delete activeAdvancedDownloads[window.editingDownloadId];
+                            }
+                            window.editingDownloadId = null;
+                        }
+
                         const downloadId = Date.now().toString(36) + Math.random().toString(36).substr(2);
-                        const request = getDownloadRequestObject({
-                            type: isVideo ? 'download_video_advanced' : 'download_advanced',
-                            downloadId: downloadId, url: url, playlist: isPlaylist, formatId: formatId
-                        });
-                        createAdvancedDownloadRow(downloadId, url, isVideo, formatQualityText(qualityText, isVideo), request);
+                        baseRequest.downloadId = downloadId;
+                        const request = getDownloadRequestObject(baseRequest);
+                        createAdvancedDownloadRow(downloadId, url, isVideo, baseRequest.qualityText, request);
                         ws.send(JSON.stringify(request));
                         urlInput.value = '';
+                        hideSubsSection();
+
                     } else {
                         showStatus('requesting');
                         setAllButtonsDisabled(true);
-                        const request = getDownloadRequestObject({
-                            type: isVideo ? 'download_video' : 'download',
-                            url: url, playlist: isPlaylist, formatId: formatId
-                        });
+                        const request = getDownloadRequestObject(baseRequest);
                         ws.send(JSON.stringify(request));
-
                         urlInput.value = '';
+                        hideSubsSection();
+
                     }
+
+                    hiddenDirectUrl = null;
+                    hiddenCustomTitle = null;
                 }
                 multiMp3Dropdown.addEventListener('click', (event) => {
                     event.preventDefault();
@@ -4090,7 +5435,8 @@
                             const downloadId = Date.now().toString(36) + Math.random().toString(36).substr(2);
                             const request = getDownloadRequestObject({
                                 type: isVideo ? 'download_video_advanced' : 'download_advanced',
-                                downloadId: downloadId, url: url, formatId: formatId
+                                downloadId: downloadId, url: url, formatId: formatId,
+                                qualityText: formatQualityText(rawQualityText, isVideo)
                             });
                             createAdvancedDownloadRow(downloadId, url, isVideo, formatQualityText(rawQualityText, isVideo), request);
                             ws.send(JSON.stringify(request));
@@ -4137,6 +5483,7 @@
                             const request = getDownloadRequestObject({
                                 type: isVideo ? 'download_video_advanced' : 'download_advanced',
                                 downloadId: downloadId, url: url, formatId: formatId,
+                                qualityText: formatQualityText(qualityText, isVideo),
                                 playlistTitle: currentPlaylistTitle
                             });
                             createAdvancedDownloadRow(downloadId, url, isVideo, formatQualityText(qualityText, isVideo), request);
@@ -4155,15 +5502,20 @@
                         ws.send(JSON.stringify(request));
                     }
 
+                    urlInput.value = '';
+
                 }
 
                 const goBackToMain = () => {
+                    window.editingDownloadId = null;
                     multiLinkSection.style.display = 'none';
                     playlistSelectionView.style.display = 'none';
                     mainContent.style.display = 'block';
                     singleLinkSection.style.display = 'block';
                     topBackBtn.style.display = 'none';
                     urlInput.value = '';
+                                        hideSubsSection(); 
+
                     urlInput.focus();
                 };
 
@@ -4187,8 +5539,16 @@
                     });
                 }
 
-                document.querySelectorAll('.cancel-btn').forEach(btn => { btn.addEventListener('click', () => { if (ws && ws.readyState === WebSocket.OPEN) { ws.send(JSON.stringify({ type: 'cancel_download' })); } }); });
-                document.getElementById('show-files-btn').addEventListener('click', () => { if (downloadedFileNames.length > 0) { const fileList = downloadedFileNames.join('\n'); alert(translations.downloaded_files_title + '\n\n' + fileList); } });
+document.querySelectorAll('.cancel-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        if (statusMap.resolving_playlist && statusMap.resolving_playlist.style.display === 'block') {
+                            window.cancelPlaylistResolve = true;
+                            showStatus('cancelled');
+                        } else if (ws && ws.readyState === WebSocket.OPEN) {
+                            ws.send(JSON.stringify({ type: 'cancel_download' }));
+                        }
+                    });
+                });                document.getElementById('show-files-btn').addEventListener('click', () => { if (downloadedFileNames.length > 0) { const fileList = downloadedFileNames.join('\n'); alert(translations.downloaded_files_title + '\n\n' + fileList); } });
                 window.addEventListener('click', (event) => {
 
                     if (!event.target.closest('.dropdown')) {
@@ -4204,74 +5564,49 @@
                 document.querySelectorAll('.reset-btn').forEach(button => { button.addEventListener('click', resetUI); });
 
                 let debounceTimer;
+
+                let hiddenDirectUrl = null;
+                let hiddenCustomTitle = null;
+                let hiddenCustomThumbnail = null;
+
+
+                window.addEventListener('NF_HIDDEN_DATA', (e) => {
+                    if (e.detail) {
+                        hiddenDirectUrl = e.detail.directUrl || null;
+                        hiddenCustomTitle = e.detail.customTitle || null;
+                        hiddenCustomThumbnail = e.detail.thumbnail || null;
+                        console.log("Hidden Tunnel Received:", hiddenDirectUrl, hiddenCustomTitle);
+                    }
+                });
+
                 urlInput.addEventListener('input', () => {
+                    hiddenDirectUrl = null;
+                    hiddenCustomTitle = null;
+
                     clearTimeout(debounceTimer);
                     debounceTimer = setTimeout(() => {
                         const url = urlInput.value.trim();
                         if (url.includes("list=")) {
-                            showStatus('resolving_playlist'); if (ws && ws.readyState === WebSocket.OPEN) {
+                            window.cancelPlaylistResolve = false;
+                            showStatus('resolving_playlist');
+                            if (ws && ws.readyState === WebSocket.OPEN) {
                                 ws.send(JSON.stringify({ type: 'get_playlist_details', url: url }));
                             }
                         }
                     }, 800);
                 });
-                selectAllCheckbox.addEventListener('change', (e) => {
+
+
+
+                function validateUrl(url) {
+                    const trimmedUrl = url.trim();
+                    if (!trimmedUrl || !/^https?:\/\//i.test(trimmedUrl)) {
+                        return null;
+                    }
+                    return trimmedUrl;
+                } selectAllCheckbox.addEventListener('change', (e) => {
                     document.querySelectorAll('.video-checkbox').forEach(cb => cb.checked = e.target.checked);
                 });
-                function startPlaylistDownload(formatId, isVideo, qualityText) {
-                    const selectedUrls = [];
-                    document.querySelectorAll('.video-checkbox:checked').forEach(cb => {
-                        selectedUrls.push(cb.dataset.url);
-                    });
-
-                    if (selectedUrls.length === 0) {
-                        alert(translations.no_videos_selected_alert || "Please select at least one video to download.");
-                        return;
-                    }
-
-                    if (isAdvancedMode) {
-                        playlistSelectionView.style.display = 'none';
-                        topBackBtn.style.display = 'none';
-                        mainContent.style.display = 'block';
-
-                        selectedUrls.slice().reverse().forEach(url => {
-                            const downloadId = Date.now().toString(36) + Math.random().toString(36).substr(2);
-
-                            const request = getDownloadRequestObject({
-                                type: isVideo ? 'download_video_advanced' : 'download_advanced',
-                                downloadId: downloadId,
-                                url: url,
-                                formatId: formatId,
-                                playlistTitle: currentPlaylistTitle
-                            });
-
-                            let displayQuality = isVideo
-                                ? "MP4: " + (qualityText ? qualityText.replace(' (MP4)', '') : "")
-                                : (qualityText ? qualityText.replace(' - ', ': ') : "MP3");
-
-                            createAdvancedDownloadRow(downloadId, url, isVideo, displayQuality, request);
-                            ws.send(JSON.stringify(request));
-                        });
-                    } else {
-                        playlistSelectionView.style.display = 'none';
-                        topBackBtn.style.display = 'none';
-
-                        if (selectedUrls.length > 1) { showStatus('playlist'); } else { showStatus('requesting'); }
-
-                        const destinationPath = localStorage.getItem('destinationPath');
-                        const isNetfree = document.getElementById('netfree-toggle').checked;
-                        const currentLang = localStorage.getItem('lang') || 'en';
-
-                        ws.send(JSON.stringify({
-                            type: 'download_queue', urls: selectedUrls, formatId: formatId,
-                            destinationPath: destinationPath, isNetfreeUser: isNetfree,
-                            playlistTitle: currentPlaylistTitle, language: currentLang
-                        }));
-                    }
-
-                    urlInput.value = '';
-
-                }
                 const extGuideRow = document.getElementById('extension-guide-row');
                 const extGuideModal = document.getElementById('extension-guide-modal');
                 const closeExtGuide = document.getElementById('close-extension-guide');
@@ -4279,38 +5614,36 @@
                 if (extGuideRow) {
                     extGuideRow.addEventListener('click', () => {
                         toggleSidebar();
+                        const extState = document.documentElement.getAttribute('data-ext-state');
 
-                        const titleEl = extGuideModal.querySelector('h3');
-                        const textEl = extGuideModal.querySelector('p');
-                        if (document.documentElement.getAttribute('data-nf-extension') === 'installed') {
-
-                            titleEl.innerHTML = translations.extension_installed_title || "התוסף מותקן ✅";
-                            titleEl.style.color = "#2ecc71";
-                            textEl.innerHTML = translations.extension_installed_text || "התוסף מותקן ופועל בהצלחה!";
-                            textEl.style.textAlign = "center";
+                        if (extState === 'updated') {
+                            window.postMessage({ action: 'request_ext_settings' }, '*');
                         } else {
+                            const titleEl = extGuideModal.querySelector('h3');
+                            const textEl = extGuideModal.querySelector('p');
+                            const currentLang = localStorage.getItem('lang') || 'he';
 
-                            titleEl.innerHTML = translations.extension_guide_title || "מדריך התקנת תוסף לדפדפן";
-                            titleEl.style.color = "var(--color-blue)";
-                            textEl.innerHTML = translations.extension_guide_text || "";
+                            if (extState === 'outdated') {
+                                titleEl.innerHTML = currentLang === 'he' ? "עדכון תוסף נדרש" : "Extension Update Required";
+                                titleEl.style.color = "var(--color-red)";
+                                textEl.innerHTML = (currentLang === 'he' ? "<b>התוסף שברשותך ישן! כדי להמשיך להשתמש בו עליך לעדכן אותו:</b><br><br>" : "<b>Your extension is old! Please update to continue:</b><br><br>") + (translations.extension_guide_text || "");
+                            } else {
+                                titleEl.innerHTML = translations.extension_guide_title || "מדריך התקנת תוסף לדפדפן";
+                                titleEl.style.color = "var(--color-blue)";
+                                textEl.innerHTML = translations.extension_guide_text || "";
+                            }
+
                             textEl.style.textAlign = "start";
+                            extGuideModal.classList.add('visible');
                         }
-
-                        extGuideModal.classList.add('visible');
                     });
-                } if (closeExtGuide) {
+                }
+
+                if (closeExtGuide) {
                     closeExtGuide.addEventListener('click', () => {
                         extGuideModal.classList.remove('visible');
                     });
                 }
-                if (extGuideModal) {
-                    extGuideModal.addEventListener('click', (e) => {
-                        if (e.target === extGuideModal) {
-                            extGuideModal.classList.remove('visible');
-                        }
-                    });
-                }
-
                 const noInternetModal = document.getElementById('no-internet-modal');
                 const tryAgainInternetBtn = document.getElementById('try-again-internet-btn');
 
@@ -4339,6 +5672,8 @@
                     }
                 });
                 handleConnectionChange();
+                checkExtensionUI(); 
+
                 tryConnectLoop();
             }
             const initialLang = localStorage.getItem('lang') || (navigator.language.startsWith('he') ? 'he' : 'en');
@@ -4397,6 +5732,175 @@
             </p>
             <div class="modal-footer">
                 <button id="close-extension-guide" class="reset-btn" data-i18n="close">סגור</button>
+            </div>
+        </div>
+    </div>
+    <div id="ext-update-notification-modal" class="custom-modal hidden">
+        <div class="modal-content">
+            <h3 style="color: var(--color-blue);" data-i18n="ext_update_available">גרסה חדשה של התוסף זמינה!</h3>
+            <p data-i18n="ext_update_desc" style="text-align: start; line-height: 1.6; margin-bottom: 15px;">
+                מומלץ להוריד את הגרסה החדשה, לגרור אותה לדף התוספים בדפדפן (chrome://extensions) ולאשר את ההחלפה.
+            </p>
+            <div class="checkbox-container" style="margin-bottom: 15px; justify-content: center;">
+                <input type="checkbox" id="ext-dont-show-again-checkbox">
+                <label for="ext-dont-show-again-checkbox" data-i18n="dont_show_again">אל תציג הודעה זו שוב</label>
+            </div>
+            <div class="modal-footer"
+                style="flex-direction: row; justify-content: center; gap: 15px; border-top: none; padding-top: 0;">
+                <button class="update-btn-main download-ext-btn" data-i18n="download">הורד</button>
+                <button id="close-ext-update-btn" class="update-btn-secondary" data-i18n="close">סגור</button>
+            </div>
+        </div>
+    </div>
+    <div id="error-details-modal" class="custom-modal hidden">
+        <div class="modal-content" style="max-width: 550px; width: 90%;">
+            <h3 style="color: var(--color-red);" data-i18n="error_details_title">פרטי שגיאה</h3>
+
+            <div id="error-explanation"
+                style="text-align: start; margin-bottom: 15px; color: #fff; font-size: 0.95rem; line-height: 1.5; background: rgba(234, 89, 77, 0.1); padding: 10px; border-radius: 8px; border-right: 4px solid var(--color-red);">
+            </div>
+
+            <div style="text-align: start; margin-bottom: 5px; font-size: 0.8rem; color: #aaa;"
+                data-i18n="error_log_snippet">פלט השגיאה (שורות אחרונות):</div>
+            <pre id="error-raw-log"
+                style="background: #1a1a1a; padding: 10px; border-radius: 6px; font-size: 0.75rem; color: #ccc; text-align: left; direction: ltr; overflow-y: auto; max-height: 120px; border: 1px solid #444; white-space: pre-wrap; font-family: monospace;"></pre>
+
+            <div class="modal-footer"
+                style="flex-direction: row; justify-content: center; margin-top: 15px; gap: 15px;">
+                <button id="modal-netfree-btn" class="update-btn-main"
+                    style="background-color: var(--color-red); display: none;" data-i18n="netfree_try_mode_btn">נסה
+                    להפעיל מצב תאימות</button>
+                <button id="modal-cookies-btn" class="update-btn-main" style="display: none;"
+                    data-i18n="cookies_import_retry_btn">ייבא עוגיות ונסה שוב</button>
+
+                <button id="modal-open-log-btn" class="update-btn-main" data-i18n="open_full_log">הצג לוג מלא</button>
+                <button id="close-error-modal-btn" class="update-btn-secondary" data-i18n="close">סגור</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="custom-alert-modal" class="custom-modal hidden">
+        <div class="modal-content" style="max-width: 400px; width: 90%;">
+            <p id="custom-alert-text"
+                style="color: #eee; font-size: 1.05rem; line-height: 1.6; white-space: pre-wrap; margin-bottom: 20px; margin-top: 10px;">
+            </p>
+            <div class="modal-footer" style="border-top: 1px solid #444; padding-top: 15px;">
+                <button id="custom-alert-btn" class="update-btn-main">אישור</button>
+            </div>
+        </div>
+    </div>
+    <div id="ext-settings-modal" class="custom-modal hidden ext-settings-modal">
+        <div class="modal-content">
+            <h3>
+                <svg viewBox="0 0 67 81" class="svg-icon setting-icon" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    style="width: 24px; height: 28px; stroke-width: 6px; margin-inline-end: 2px;">
+                    <defs>
+                        <mask id="cut-gray-area-title">
+                            <rect width="100%" height="100%" fill="white" />
+                            <ellipse cx="43" cy="62" rx="18" ry="19" fill="black" />
+                        </mask>
+                    </defs>
+                    <path mask="url(#cut-gray-area-title)"
+                        d="M49.4743 24.9752C49.7885 25.2897 50.181 25.5148 50.6111 25.6272C51.0413 25.7395 51.4937 25.7351 51.9216 25.6144C52.3495 25.4936 52.7375 25.2609 53.0455 24.9403C53.3535 24.6196 53.5705 24.2226 53.6739 23.7902C53.9334 22.7099 54.4762 21.7184 55.2462 20.9176C56.0163 20.1169 56.9859 19.5359 58.0551 19.2345C59.1243 18.9331 60.2546 18.9222 61.3294 19.2029C62.4043 19.4836 63.3849 20.0457 64.1703 20.8314C64.9557 21.6171 65.5175 22.598 65.7978 23.6731C66.0781 24.7481 66.0668 25.8784 65.7651 26.9476C66.0668 24.7481 66.0668 25.8784 65.7651 26.9476C65.4633 28.0168 64.8821 28.9863 64.0811 29.7562C63.2802 30.526 62.2885 31.0685 61.2083 31.3276C60.7759 31.4311 60.3789 31.6481 60.0583 31.9561C59.7377 32.2642 59.505 32.6521 59.3843 33.0801C59.2635 33.508 59.2591 33.9604 59.3715 34.3906C59.4838 34.8209 59.7089 35.2133 60.0234 35.5276L64.2305 39.7325C64.7909 40.2929 65.2355 40.9582 65.5387 41.6905C65.842 42.4227 65.9981 43.2075 65.9981 44C65.9981 44.7925 65.842 45.5773 65.5387 46.3096C65.2355 47.0418 64.7909 47.7071 64.2305 48.2675L60.0234 52.4749C59.7092 52.7895 59.3167 53.0146 58.8865 53.1269C58.4564 53.2393 58.004 53.2349 57.5761 53.1141C57.1482 52.9934 56.7602 52.7607 56.4522 52.44C56.1442 52.1194 55.9272 51.7224 55.8238 51.2899C55.5643 50.2097 55.0215 49.2181 54.2515 48.4174C53.4814 47.6167 52.5118 47.0357 51.4426 46.7343C50.3734 46.4329 49.2431 46.422 48.1683 46.7027C47.0934 46.9833 46.1128 47.5455 45.3274 48.3312C44.542 49.1169 43.9802 50.0978 43.6999 51.1728C43.4196 52.2478 43.4309 53.3782 43.7326 54.4474C44.0344 55.5166 44.6156 56.4861 45.4165 57.2559C46.2175 58.0258 47.2091 58.5682 48.2894 58.8274C48.7218 58.9309 49.1188 59.1478 49.4394 59.4559C49.76 59.7639 49.9927 60.1519 50.1134 60.5798C50.2342 61.0078 50.2386 61.4602 50.1262 61.8904C50.0139 62.3206 49.7888 62.7131 49.4743 63.0273L45.2671 67.2323C44.7068 67.7927 44.0415 68.2373 43.3094 68.5406C42.5772 68.8439 41.7925 69 41 69C40.2075 69 39.4228 68.8439 38.6906 68.5406C37.9585 68.2373 37.2932 67.7927 36.7329 67.2323L32.5257 63.0248C32.2115 62.7103 31.819 62.4852 31.3889 62.3728C30.9587 62.2605 30.5063 62.2649 30.0784 62.3856C29.6505 62.5064 29.2625 62.7391 28.9545 63.0597C28.6465 63.3804 28.4295 63.7774 28.3261 64.2098C28.0666 65.2901 27.5238 66.2816 26.7538 67.0824C25.9837 67.8831 25.0141 68.4641 23.9449 68.7655C22.8757 69.0669 21.7454 69.0778 20.6706 68.7971C19.5957 68.5164 18.6151 67.9543 17.8297 67.1686C17.0443 66.3829 16.4825 65.402 16.2022 64.3269C15.9219 63.2519 15.9332 62.1216 16.2349 61.0524C16.5367 59.9832 17.1179 59.0137 17.9189 58.2438C18.7198 57.474 19.7114 56.9315 20.7917 56.6724C21.2241 56.5689 21.6211 56.3519 21.9417 56.0439C22.2623 55.7359 22.495 55.3479 22.6157 54.9199C22.7365 54.492 22.7409 54.0396 22.6285 53.6094C22.5162 53.1791 22.2911 52.7867 21.9766 52.4724L17.7695 48.2675C17.2091 47.7071 16.7645 47.0418 16.4613 46.3096C16.158 45.5773 16.0019 44.7925 16.0019 44C16.0019 43.2075 16.158 42.4227 16.4613 41.6905C16.7645 40.9582 17.2091 40.2929 17.7695 39.7325L21.9766 35.5251C22.2908 35.2105 22.6833 34.9854 23.1134 34.8731C23.5436 34.7607 23.996 34.7652 24.4239 34.8859C24.8518 35.0066 25.2398 35.2393 25.5478 35.56C25.8558 35.8806 26.0728 36.2776 26.1762 36.7101C26.4357 37.7903 26.9785 38.7819 27.7485 39.5826C28.5186 40.3833 29.4882 40.9643 30.5574 41.2657C31.6266 41.5671 32.7569 41.578 33.8317 41.2974C34.9066 41.0167 35.8872 40.4545 36.6726 39.6688C37.458 38.8831 38.0198 37.9022 38.3001 36.8272C38.5804 35.7522 38.5691 34.6218 38.2674 33.5526C37.9656 32.4834 37.3844 31.5139 36.5834 30.7441C35.7825 29.9742 34.7909 29.4318 33.7106 29.1726C33.2782 29.0691 32.8812 28.8522 32.5606 28.5441C32.24 28.2361 32.0073 27.8481 31.8866 27.4202C31.7658 26.9922 31.7614 26.5398 31.8738 26.1096C31.9861 25.6794 32.2112 25.2869 32.5257 24.9727L36.7329 20.7677C37.2932 20.2073 37.9585 19.7627 38.6906 19.4594C39.4228 19.1561 40.2075 19 41 19C41.7925 19 42.5772 19.1561 43.3094 19.4594C44.0415 19.7627 44.7068 20.2073 45.2671 20.7677L49.4743 24.9752Z"
+                        stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M38.1331 43.755C38.2364 42.6681 38.7412 41.6588 39.5489 40.9243C40.3566 40.1897 41.4091 39.7827 42.5009 39.7827C43.5927 39.7827 44.6452 40.1897 45.4529 40.9243C46.2606 41.6588 46.7654 42.6681 46.8687 43.755C46.9308 44.4571 47.1611 45.1339 47.5402 45.7281C47.9193 46.3223 48.4359 46.8165 49.0465 47.1687C49.657 47.521 50.3434 47.721 51.0475 47.7518C51.7517 47.7826 52.4529 47.6432 53.0918 47.3456C54.0839 46.8952 55.2081 46.83 56.2456 47.1628C57.2831 47.4955 58.1596 48.2024 58.7047 49.1458C59.2497 50.0892 59.4242 51.2017 59.1943 52.2667C58.9643 53.3317 58.3463 54.273 57.4606 54.9075C56.8838 55.3122 56.413 55.8499 56.0879 56.475C55.7629 57.1002 55.5932 57.7944 55.5932 58.499C55.5932 59.2037 55.7629 59.8979 56.0879 60.5231C56.413 61.1482 56.8838 61.6859 57.4606 62.0906C58.3463 62.7251 58.9643 63.6664 59.1943 64.7314C59.4242 65.7964 59.2497 66.9089 58.7047 67.8523C58.1596 68.7957 57.2831 69.5026 56.2456 69.8353C55.2081 70.1681 54.0839 70.1029 53.0918 69.6525C52.4529 69.3548 51.7517 69.2155 51.0475 69.2463C50.3434 69.2771 49.657 69.4771 49.0465 69.8293C48.4359 70.1816 47.9193 70.6757 47.5402 71.27C47.1611 71.8642 46.9308 72.541 46.8687 73.2431C46.7654 74.33 46.2606 75.3393 45.4529 76.0738C44.6452 76.8084 43.5927 77.2154 42.5009 77.2154C41.4091 77.2154 40.3566 76.8084 39.5489 76.0738C38.7412 75.3393 38.2364 74.33 38.1331 73.2431C38.0711 72.5408 37.8408 71.8637 37.4616 71.2692C37.0824 70.6748 36.5655 70.1805 35.9548 69.8282C35.344 69.4759 34.6573 69.276 33.9529 69.2454C33.2485 69.2148 32.5471 69.3545 31.9081 69.6525C30.916 70.1029 29.7918 70.1681 28.7543 69.8353C27.7168 69.5026 26.8403 68.7957 26.2952 67.8523C25.7502 66.9089 25.5757 65.7964 25.8056 64.7314C26.0356 63.6664 26.6536 62.7251 27.5393 62.0906C28.1161 61.6859 28.587 61.1482 28.912 60.5231C29.237 59.8979 29.4067 59.2037 29.4067 58.499C29.4067 57.7944 29.237 57.1002 28.912 56.475C28.587 55.8499 28.1161 55.3122 27.5393 54.9075C26.6548 54.2727 26.0379 53.3317 25.8085 52.2674C25.5791 51.2032 25.7536 50.0916 26.2981 49.1488C26.8425 48.206 27.718 47.4993 28.7545 47.1661C29.791 46.8328 30.9143 46.8968 31.9062 47.3456C32.5451 47.6432 33.2464 47.7826 33.9505 47.7518C34.6547 47.721 35.9516 47.1687C36.5621 46.8165 37.0788 46.3223 37.4578 45.7281C37.8369 45.1339 38.0672 44.4571 38.1293 43.755"
+                        stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M42.5 64.125C45.6066 64.125 48.125 61.6066 48.125 58.5C48.125 55.3934 45.6066 52.875 42.5 52.875C39.3934 52.875 36.875 55.3934 36.875 58.5C36.875 61.6066 39.3934 64.125 42.5 64.125Z"
+                        stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span data-i18n="ext_settings_title">הגדרות תוסף הדפדפן</span>
+            </h3>
+            <div class="ext-setting-section">
+                <h4 data-i18n="ext_btn_style_title">עיצוב כפתור ההורדה ביוטיוב</h4>
+                <p data-i18n="ext_btn_style_desc">בחר כיצד ייראה כפתור ההורדה מתחת לסרטונים.</p>
+                <div class="style-cards">
+                    <label class="style-card" id="card-classic"><input type="radio" name="ext-btn-style"
+                            value="classic">
+                        <div class="style-preview">
+                            <div class="btn-mock" style="background:#d85a53; color:#fff;" data-i18n="ext_mock_download">
+                                ↓ הורד</div>
+                        </div><span data-i18n="ext_style_classic">רגיל (אדום)</span>
+                    </label>
+                    <label class="style-card" id="card-official"><input type="radio" name="ext-btn-style"
+                            value="official">
+                        <div class="style-preview" style="background:#fff;">
+                            <div class="btn-mock" style="background:#f2f2f2; color:#0f0f0f;"
+                                data-i18n="ext_mock_download">↓ הורד</div>
+                        </div><span data-i18n="ext_style_official">רשמי (יוטיוב)</span>
+                    </label>
+                    <label class="style-card" id="card-floating"><input type="radio" name="ext-btn-style"
+                            value="floating">
+                        <div class="style-preview" style="background:#2c3e50;">
+                            <div class="btn-mock"
+                                style="position:absolute; top:4px; left:4px; background:rgba(30,30,30,0.8); color:#fff; border:1px solid #555; border-radius:4px;"
+                                data-i18n="ext_mock_download_float">↓ הורד סרטון</div>
+                        </div><span data-i18n="ext_style_floating">צף (על הוידאו)</span>
+                    </label>
+                </div>
+            </div>
+            <div class="ext-setting-section" style="border-top: 1px solid #eee; padding-top: 20px; display: flex; justify-content: space-between; align-items: center; background: #fdfdfd; margin-bottom: 25px;">
+                <div style="max-width: 80%; padding-inline-end: 15px; text-align: start;">
+                    <h4 style="margin: 0 0 5px 0; color: #2c3e50; font-size: 1.05rem;" data-i18n="ext_generic_btn_title">כפתור צף אוניברסלי</h4>
+                    <p style="margin: 0; font-size: 0.85rem; color: #7f8c8d; line-height: 1.5;" data-i18n="ext_generic_btn_desc">
+                        מאפשר להוריד סרטונים וקבצי שמע מאתרי מדיה שונים שאינם יוטיוב. כאשר הגדרה זו פעילה, יופיע כפתור הורדה קטן בפינת הנגן באופן אוטומטי.
+                    </p>
+                </div>
+                <label class="switch" style="flex-shrink: 0;">
+                    <input type="checkbox" id="ext-generic-btn-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="ext-setting-section" style="border-top: 1px solid #eee; padding-top: 20px;">
+                <h4 data-i18n="ext_export_cookies_title">ייצוא עוגיות (Cookies)</h4>
+                <p data-i18n="ext_export_cookies_desc">מייצא את העוגיות מיוטיוב לקובץ טקסט עבור תוכנות הורדה חיצוניות.
+                </p>
+                <button id="ext-export-cookies-btn" class="ext-btn-primary ext-btn-blue"
+                    style="font-size: 1rem; padding: 12px 24px;">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 2a10 10 0 1 0 10 10 1 1 0 0 0-1-1 3 3 0 0 1-3-3 1 1 0 0 0-1-1 3 3 0 0 1-3-3 1 1 0 0 0-2-2z">
+                        </path>
+                        <circle cx="7.5" cy="14.5" r="1" fill="currentColor"></circle>
+                        <circle cx="11.5" cy="17" r="1" fill="currentColor"></circle>
+                        <circle cx="15.5" cy="14" r="1" fill="currentColor"></circle>
+                        <circle cx="9.5" cy="9.5" r="1" fill="currentColor"></circle>
+                        <circle cx="14" cy="10" r="1" fill="currentColor"></circle>
+                    </svg>
+                    <span data-i18n="ext_export_cookies_btn">הורד עוגיות</span>
+                </button>
+            </div>
+
+            <div class="modal-footer"
+                style="flex-direction: row; justify-content: space-between; border-top: 1px solid #eee; padding-top: 15px;">
+                <button id="ext-update-btn" class="ext-btn-primary">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 2v6h-6"></path>
+                        <path d="M3 12a9 9 0 1 0 2.13-5.83L2 12"></path>
+                    </svg>
+                    <span data-i18n="check_ext_update">בדוק אם קיים עדכון לתוסף</span>
+                </button>
+                <button id="close-ext-settings-btn" class="ext-btn-primary ext-btn-secondary"
+                    data-i18n="close">סגור</button>
+            </div>
+        </div>
+    </div>
+    <div id="duplicate-ext-modal" class="custom-modal hidden">
+        <div class="modal-content" style="border-color: #f39c12; max-width: 450px;">
+            <h3 style="color: #f39c12;" data-i18n="duplicate_ext_title">זוהתה כפילות תוספים! ⚠️</h3>
+            <p data-i18n="duplicate_ext_desc" style="text-align: start; line-height: 1.6; margin-bottom: 20px;">
+                נראה שיש לך יותר מגרסה אחת של התוסף מותקנת בדפדפן, מה שעלול לגרום להתנגשויות.<br><br>
+                אנא פתח את דף התוספים (<span class='copy-ext-url' title='לחץ להעתקה'>chrome://extensions</span>), <b>הסר
+                    את כל</b> התוספים של NF Downloader, ואז התקן מחדש רק את הקובץ המעודכן.
+            </p>
+            <div class="modal-footer"
+                style="flex-direction: row; justify-content: center; border-top: none; padding-top: 0;">
+                <button class="update-btn-main" style="background-color: #f39c12; color: #fff; width: 100%;"
+                    onclick="document.getElementById('duplicate-ext-modal').classList.remove('visible')"
+                    data-i18n="duplicate_ext_btn">הבנתי, אטפל בזה</button>
             </div>
         </div>
     </div>

@@ -43,7 +43,7 @@ public class App {
 
     private static final int PORT = 9595;
     private static final String APP_NAME = "NFmp3Downloader";
-    private static final String CURRENT_VERSION = "3.0.1";
+    private static final String CURRENT_VERSION = "3.1.0";
     private static final String GITHUB_API_URL = "https://api.github.com/repos/mps435/NFmp3Downloader/releases/latest";
     private static Logger logger;
     private static final ConcurrentHashMap<String, Session> activeSessions = new ConcurrentHashMap<>();
@@ -119,6 +119,10 @@ public class App {
                 sendMessage(session, DownloadMessage.error("Critical error fetching playlist details"));
             }
         }).start();
+    }
+
+    public static ConcurrentHashMap<String, Session> getActiveSessions() {
+        return activeSessions;
     }
 
     public static void main(String[] args) {
@@ -208,8 +212,8 @@ public class App {
                 }
 
                 checkForUpdatesInBackground(ctx.session);
+                DownloadService.sendCurrentState(ctx.session);
             });
-
             ws.onClose(ctx -> {
                 logger.info("WebSocket client disconnected: {}", ctx.getSessionId());
                 activeSessions.remove(ctx.getSessionId());
@@ -258,7 +262,7 @@ public class App {
 
                         if (urls.size() == 1) {
                             String singleUrl = urls.get(0);
-                            DownloadService.startDownload(singleUrl, false, formatId, destinationPath, isNetfree, ctx.session);
+                            DownloadService.startDownload(singleUrl, null, null, false, formatId, destinationPath, isNetfree, ctx.session, null);
                         } else {
                             DownloadService.startDownloadQueue(urls, formatId, destinationPath, isNetfree, ctx.session, playlistTitle, language);
                         }
@@ -267,18 +271,35 @@ public class App {
                         String youtubeUrl = jsonNode.get("url").asText();
                         getPlaylistDetailsFromGas(youtubeUrl, ctx.session);
 
-                    } else if ("download".equals(type) || "download_video".equals(type)) {
+                    } else if ("get_subtitles".equals(type)) {
                         String youtubeUrl = jsonNode.get("url").asText();
-                        String formatId = jsonNode.has("formatId") ? jsonNode.get("formatId").asText(null) : null;
-                        DownloadService.startDownload(youtubeUrl, false, formatId, destinationPath, isNetfree, ctx.session);
+                        DownloadService.fetchAvailableSubtitles(youtubeUrl, isNetfree, ctx.session);
 
-                    } else if ("download_advanced".equals(type) || "download_video_advanced".equals(type)) {
+                    } else if ("download".equals(type) || "download_video".equals(type) || "download_advanced".equals(type) || "download_video_advanced".equals(type)) {
                         String youtubeUrl = jsonNode.get("url").asText();
                         String formatId = jsonNode.has("formatId") ? jsonNode.get("formatId").asText(null) : null;
-                        boolean isVideo = "download_video_advanced".equals(type);
+
+                        
+                        String directUrl = jsonNode.has("directUrl") ? jsonNode.get("directUrl").asText(null) : null;
+                        String customTitle = jsonNode.has("customTitle") ? jsonNode.get("customTitle").asText(null) : null;
+                        String customThumbnail = jsonNode.has("customThumbnail") ? jsonNode.get("customThumbnail").asText(null) : null; 
+
+                        boolean isVideo = type.contains("video");
                         String playlistTitle = jsonNode.has("playlistTitle") ? jsonNode.get("playlistTitle").asText(null) : null;
+                        String qualityText = jsonNode.has("qualityText") ? jsonNode.get("qualityText").asText("") : "";
+                        String cookies = jsonNode.has("cookies") ? jsonNode.get("cookies").asText(null) : null;
 
-                        DownloadService.startAdvancedDownload(downloadId, youtubeUrl, formatId, destinationPath, isNetfree, ctx.session, isVideo, playlistTitle);
+                        
+                        boolean downloadSubs = jsonNode.has("downloadSubs") && jsonNode.get("downloadSubs").asBoolean(false);
+                        String subsLang = jsonNode.has("subsLang") ? jsonNode.get("subsLang").asText("he") : "he";
+                        String subsType = jsonNode.has("subsType") ? jsonNode.get("subsType").asText("embed") : "embed";
+                        DownloadService.SubsOptions subs = downloadSubs ? new DownloadService.SubsOptions(subsLang, subsType) : null;
+
+                        if (type.contains("advanced")) {
+                            DownloadService.startAdvancedDownload(downloadId, youtubeUrl, directUrl, customTitle, customThumbnail, formatId, destinationPath, isNetfree, ctx.session, isVideo, playlistTitle, qualityText, cookies, subs);
+                        } else {
+                            DownloadService.startDownload(youtubeUrl, directUrl, customTitle, false, formatId, destinationPath, isNetfree, ctx.session, subs);
+                        }
 
                     } else if ("select_background_image".equals(type)) {
                         new Thread(() -> {
@@ -306,9 +327,9 @@ public class App {
                                         pathToOpen = Paths.get(System.getProperty("user.home"), "Downloads");
                                     }
 
-                                    java.io.File dir = pathToOpen.toFile();
-                                    if (!dir.exists()) {
-                                        logger.warn("Folder does not exist, aborting open action: {}", dir.getAbsolutePath());
+                                    java.io.File target = pathToOpen.toFile();
+                                    if (!target.exists()) {
+                                        logger.warn("Path does not exist, aborting open action: {}", target.getAbsolutePath());
                                         return;
                                     }
 
@@ -318,9 +339,16 @@ public class App {
                                         sb.append("try { [System.Windows.Forms.SendKeys]::SendWait('{F15}'); } catch {} ");
                                         sb.append("Start-Sleep -Milliseconds 50; ");
 
-                                        String safePath = dir.getAbsolutePath().replace("'", "''");
+                                        String safePath = target.getAbsolutePath().replace("'", "''");
                                         sb.append("$path = '").append(safePath).append("'; ");
-                                        sb.append("Start-Process 'explorer.exe' -ArgumentList '/n,', \"`\"$path`\"\"; ");
+
+                                        if (target.isFile()) {
+
+                                            sb.append("Start-Process 'explorer.exe' -ArgumentList '/select,', \"`\"$path`\"\"; ");
+                                        } else {
+
+                                            sb.append("Start-Process 'explorer.exe' -ArgumentList \"`\"$path`\"\"; ");
+                                        }
 
                                         byte[] scriptBytes = sb.toString().getBytes(StandardCharsets.UTF_16LE);
                                         String encodedScript = java.util.Base64.getEncoder().encodeToString(scriptBytes);
@@ -330,9 +358,12 @@ public class App {
                                         logger.info("Successfully launched Windows Explorer via PowerShell (forced to foreground).");
 
                                     } else {
-
                                         if (java.awt.Desktop.isDesktopSupported() && java.awt.Desktop.getDesktop().isSupported(java.awt.Desktop.Action.OPEN)) {
-                                            java.awt.Desktop.getDesktop().open(dir);
+                                            if (target.isFile()) {
+                                                java.awt.Desktop.getDesktop().open(target.getParentFile());
+                                            } else {
+                                                java.awt.Desktop.getDesktop().open(target);
+                                            }
                                             logger.info("Successfully opened folder using Desktop API.");
                                         }
                                     }
@@ -441,7 +472,7 @@ public class App {
     }
 
     private static void setupBinaries() {
-        String[] binaries = {"yt-dlp.exe", "ffmpeg.exe"};
+        String[] binaries = {"yt-dlp.exe", "ffmpeg.exe", "qjs.exe"};
         try {
             Path binDir = PathUtils.getBinDirectory();
             if (!Files.exists(binDir)) {

@@ -26,6 +26,28 @@ public class DownloadMessage {
     private String releaseNotes;
     private String downloadUrl;
 
+    public static class ActiveDownloadState {
+
+        public String id;
+        public String url;
+        public boolean isVideo;
+        public String qualityText;
+        public String title;
+        public String thumbnail;
+        public boolean isPaused;
+        public String formatId;
+        public String destinationPath;
+        public boolean isNetfree;
+        public String playlistTitle;
+        public String currentState;
+        public String lastPercent;
+        public String lastSpeed;
+
+    }
+
+    private List<ActiveDownloadState> activeDownloads;
+    private Boolean isSingleDownloadActive;
+
     public DownloadMessage(String type) {
         this.type = type;
     }
@@ -52,7 +74,8 @@ public class DownloadMessage {
         msg.setTotal(total);
         return msg;
     }
- public static DownloadMessage success(String path) {
+
+    public static DownloadMessage success(String path) {
         DownloadMessage msg = new DownloadMessage("success");
         msg.setPath(path);
         return msg;
@@ -88,7 +111,7 @@ public class DownloadMessage {
         return msg;
     }
 
-public static DownloadMessage queueComplete(int successCount, int failureCount, List<String> successfulFiles, String path) {
+    public static DownloadMessage queueComplete(int successCount, int failureCount, List<String> successfulFiles, String path) {
         DownloadMessage msg = new DownloadMessage("queue_complete");
         msg.setSuccessCount(successCount);
         msg.setFailureCount(failureCount);
@@ -96,6 +119,7 @@ public static DownloadMessage queueComplete(int successCount, int failureCount, 
         msg.setPath(path);
         return msg;
     }
+
     public static DownloadMessage updateAvailable(String version, String releaseNotes, String downloadUrl) {
         DownloadMessage msg = new DownloadMessage("update_available");
         msg.setVersion(version);
@@ -113,6 +137,12 @@ public static DownloadMessage queueComplete(int successCount, int failureCount, 
 
     public static DownloadMessage netfreeBlocked() {
         return new DownloadMessage("netfree_error");
+    }
+
+    public static DownloadMessage subsStatus(String error) {
+        DownloadMessage msg = new DownloadMessage("subs_status");
+        msg.setError(error);
+        return msg;
     }
 
     public String getType() {
@@ -235,12 +265,35 @@ public static DownloadMessage queueComplete(int successCount, int failureCount, 
         this.thumbnail = thumbnail;
     }
 
-public String getDownloadId() {
+    public String getDownloadId() {
         return downloadId;
     }
 
     public void setDownloadId(String downloadId) {
         this.downloadId = downloadId;
+    }
+
+    public static DownloadMessage restoreState(List<ActiveDownloadState> activeDownloads, boolean isSingleDownloadActive) {
+        DownloadMessage msg = new DownloadMessage("restore_state");
+        msg.setActiveDownloads(activeDownloads);
+        msg.setIsSingleDownloadActive(isSingleDownloadActive);
+        return msg;
+    }
+
+    public List<ActiveDownloadState> getActiveDownloads() {
+        return activeDownloads;
+    }
+
+    public void setActiveDownloads(List<ActiveDownloadState> activeDownloads) {
+        this.activeDownloads = activeDownloads;
+    }
+
+    public Boolean getIsSingleDownloadActive() {
+        return isSingleDownloadActive;
+    }
+
+    public void setIsSingleDownloadActive(Boolean isSingleDownloadActive) {
+        this.isSingleDownloadActive = isSingleDownloadActive;
     }
 
 }
